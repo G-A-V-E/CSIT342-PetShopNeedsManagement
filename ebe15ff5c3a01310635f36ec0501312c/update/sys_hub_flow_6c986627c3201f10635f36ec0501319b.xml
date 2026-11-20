@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=1582000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>auto_close_inactive_orders</internal_name>
+        <label_cache>[{"name":"undefined","label":" - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records","usedInstances":{"6cac8df6-9091-4646-b585-6823cfe8b061":[null]},"attributes":{}},{"name":"709b466b-07b6-4586-9a3f-284ed2cf43ed.item","label":"2 - For Each➛Order Record","reference":"x_2027317_pet_sh_0_order","reference_display":"Order","type":"reference","base_type":"reference","usedInstances":{"8f3f1790-25dc-439f-b48e-0a2516e296e3":["record"],"6cac8df6-9091-4646-b585-6823cfe8b061":[null,"conditions"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"c53b5f5d-c8b4-49a8-9920-4799547d578d.Records","label":"1 - Look Up Records➛Order Records","reference":"x_2027317_pet_sh_0_order","reference_display":"Order","type":"records","base_type":"records","usedInstances":{"709b466b-07b6-4586-9a3f-284ed2cf43ed":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>e82c2eabc3201f10635f36ec050131c5</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Auto Close Inactive Orders</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>7c2c6eabc3201f10635f36ec0501310b</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:10:05</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6c986627c3201f10635f36ec0501319b</sys_id>
+        <sys_mod_count>24</sys_mod_count>
+        <sys_name>Auto Close Inactive Orders</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name>sys_hub_flow_6c986627c3201f10635f36ec0501319b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:36:29</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>478e62efc3201f10635f36ec050131a9</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=6c986627c3201f10635f36ec0501319b"/>
+    <sys_variable_value action="delete_multiple" query="document_key=6c986627c3201f10635f36ec0501319b"/>
+    <sys_flow_timer_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <day_of_month>1</day_of_month>
+        <day_of_week/>
+        <name/>
+        <published_version/>
+        <run_period/>
+        <run_start>2026-11-20 15:25:39</run_start>
+        <sys_class_name>sys_flow_timer_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:25:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7c2c6eabc3201f10635f36ec0501310b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:25:39</sys_updated_on>
+        <time>1970-01-01 08:00:00</time>
+        <timer_type>11</timer_type>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+    </sys_flow_timer_trigger>
+    <sys_flow_trigger_auto_script action="delete_multiple" query="name=Trigger:7c2c6eabc3201f10635f36ec0501310b^sys_idNOT IN382c6eabc3201f10635f36ec0501310c"/>
+    <sys_flow_trigger_auto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time/>
+        <max_drift/>
+        <name>Trigger:7c2c6eabc3201f10635f36ec0501310b</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek/>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month/>
+        <run_period/>
+        <run_start>2026-11-20 15:25:39</run_start>
+        <run_time>1970-01-01 08:00:00</run_time>
+        <run_type>daily</run_type>
+        <run_weekinmonth/>
+        <script><![CDATA[sn_flow_trigger.FlowTriggerAPI.fireTimerTrigger('7c2c6eabc3201f10635f36ec0501310b');]]></script>
+        <sys_class_name>sys_flow_trigger_auto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:25:39</sys_created_on>
+        <sys_id>382c6eabc3201f10635f36ec0501310c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:25:39</sys_updated_on>
+        <time_zone/>
+        <trigger display_value="">7c2c6eabc3201f10635f36ec0501310b</trigger>
+        <upgrade_safe>true</upgrade_safe>
+    </sys_flow_trigger_auto_script>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=6c986627c3201f10635f36ec0501319b"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=6c986627c3201f10635f36ec0501319b"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=6c986627c3201f10635f36ec0501319b^sys_idNOT INa0986627c3201f10635f36ec0501319d"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>6c986627c3201f10635f36ec0501319b</id>
+        <name>Auto Close Inactive Orders</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:10:05</sys_created_on>
+        <sys_id>a0986627c3201f10635f36ec0501319d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:10:05</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=a0986627c3201f10635f36ec0501319d"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=6c986627c3201f10635f36ec0501319b"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=6c986627c3201f10635f36ec0501319b"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6c986627c3201f10635f36ec0501319b"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=6c986627c3201f10635f36ec0501319b^sys_idNOT IN14a8e627c3201f10635f36ec0501319d"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Auto Close Inactive Orders">6c986627c3201f10635f36ec0501319b</flow>
+        <generation_source/>
+        <name>Daily</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:10:19</sys_created_on>
+        <sys_id>14a8e627c3201f10635f36ec0501319d</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:36:27</sys_updated_on>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/31STUvDQBD9K7LnGjatn7kJInhQQUsvRcJkd9Iu7JebTTWW/ndnk7RoFcNe5s3Mm/ceWW6Zhgo1K9hcGWQTpmzEYEHPO4+ErrSSWMahZ8BKiC50rIihxQmrgzNzNF5DpOEadEOgCxIDK3LOJ2wDusWXrrmXxEUMFkxiHfn6LpX59SU/5Tm9E86L/lFXqoaIu8W/Q2KttAxoWbF8nTAPgQ7EdH571FJJwQzkGUrBxWxKH+fTq7O8uphV+VTOAPGcCI/i+Ck4/hHKd7v4EdFKlIcsfiUWEOST1d1hYk2BD9kY+GjUJ45UAWsk8QKH5qEsx1gGWKydEvjko3J2QCJUetwRTrfGPg4OUqBYQ6vjPlBC2ob40CfNScUoqX5Zu/fn/cE7ZXuDY1M7AfpQQYxBVW3EJiWOGg0RlQa8V3ZV+uA2ql8mLSbrY8tq7d7paKNWNgORhGcUEWR3hN/28AKCSi4eiIaWd7378q1Ndwcfo+JyME0DjQjKxxui2+x/xN3rF5pIyFzdAgAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>daily</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=6c986627c3201f10635f36ec0501319b^sys_idNOT IN256b62e3c3201f10635f36ec050131f6,c0a966a7c3201f10635f36ec05013111,c3dae62bc3201f10635f36ec0501318e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Multiple Records">9daf2a72c75100105312134c95c26073</action_type>
+        <action_type_parent display_value="Update Multiple Records">c40e2632c75100105312134c95c260f6</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Auto Close Inactive Orders">6c986627c3201f10635f36ec0501319b</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>709b466b-07b6-4586-9a3f-284ed2cf43ed</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:22:26</sys_created_on>
+        <sys_id>256b62e3c3201f10635f36ec050131f6</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:36:27</sys_updated_on>
+        <ui_id>6cac8df6-9091-4646-b585-6823cfe8b061</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9WY227bOBCGX8XQteklJYqSclc0CLDAbgNss71JswJPSgjIkitRbZ0g775DHWzLdhLHdbPbO2tIzgyH/yeOfP3gGeWdeaHimc8jX0YhwZjgMCA+CahMQukzHFFv6hV8rmGm5SLXafsw9b7yvHHGelnzxaIq4TntfugKhpWpFzlffupnveunwIi8M7mqdOGdXd9MvQWvwJ+FNWcPW0N2udBpzoXOwcGViz350MU+NO/R4if24aJs28pKuYTI1NPfrS6UhngZz2s99ea8UNyW1dI7s1UDhkpzdVnky9WMO1NYcOi5ud9rcw/eY+zmZRq2JnU3tnpM+0p1ZnlXGqkvF9aURWdpE+sHy7yZFx+6Tbga64w3uR1qDJamBn964VJ2SfQZZR/vym9/DQEvTNHurh/MSwnHMjxxaysjGqtrdx6NudpTnc76x76D0bmeQ+R0DkowxW3qDt200SD5+ew2h4dZlpffIMva3BYzLt1OZ1BSPrsA+3lr/sQr49z+CW5aNTXm78J8afTv7uCpwEHMBEVZllBEA0lQQhlFIuRY6UiEmQi8x7bE6ZfGba4rVl+WtKssTKhlZRb2HaTwVfcVeJz2VKjkWXXxtZpkWSjjdlHvp+Jzg3GgHh4inAjKmEA4EgzRMGYo4UGG/Jhq5cuMBlrNjNXzx8d/asut7hZWGvZdW5DgDlQ/J8hxfL7frMKhFdy7eF9Ze0hHth5S/1SQUoz/I0y7HH+c0lF5xpSOKvwmlCYBppiAEkWcBIhSqRCXIUdxzLEMgkQIxV6kdOO98wKvybNqi/21sDKjc5W2oI6IXdNQlDZ1RJhqL3VPTjzyZtNzcG/1pAswPXg/g4MLt6H6yQ0OF1wfphtY8xOcih8W/vIA7dRo66rbPqk3AUmSmBKsEkQUiRElHG46lsVw+0XKZ0IqSuMTgqRxFocJB+H5/q7wcLTWWV1WNu3OaoOjXWCOJqMV9qjnOyC5YfGlk/dELJ/Kt8eig2Xc99Hnkegt/+fG71RAjKozhmF0OG/T98UyTLJAIspI4m4UguASiRGRjMlIaZJl4oQg8Oe1praE1epp4zpxNl7LXRz4xJaT++MbrVYoAxAHJDks/AgZTa66LPckPrRYg/uehfBkLAT+61gAJV4/rLJfVW1PgftUsTu6Yf69m8+354P6NhaQx5sVS++Pi0leG9N3MbdgD15F+6ayupHzJwT2s74GVxrZ6jEH89v0lzpm0GNyRAKZuGsRQ3+ZZIhhyQQXccwU/eGvQOZHDIuEA16c7uDFwzVKaVoXMlUleM64ycF9qquqrDbUgHffBW204ztHeMv/dtG7ODTfYfF5Wbgm1o/sxCU8KYvJkPDLW+pfFqIsc82LtbrZyd4W9Ff/y2Rdm60mcvPQ3oQUFoUx0z5HPoXvLwqaQEJLiUAoQcZwQrBPjibl5l9omm4tRxQAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=256b62e3c3201f10635f36ec050131f6"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Auto Close Inactive Orders">6c986627c3201f10635f36ec0501319b</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:14:41</sys_created_on>
+        <sys_id>c0a966a7c3201f10635f36ec05013111</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:36:27</sys_updated_on>
+        <ui_id>c53b5f5d-c8b4-49a8-9920-4799547d578d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VXbU/bMBD+K1U+bVJWJU1fWL9NIKRJg0qA+MKY5SRO6s11MtvpC4j/vnPspKENULruhY8+3/meOz/Pxbm5d2jsjJ2jpO952B8cjTwvCDxvOAwi7IdhMIxCL+yHjutwPCPgqXDICCznmBV6vUQ9rzcK/BHKiUJyijyUiZgIcImpzBleXVvPiTVHU8piQbgzvrl1nRwLOFjBzvh+Y0utcoIYDgmD6Cudt3OuQbg7Y34UvF2DTlAtETdHG/Bjz3XIUhEeE0iVYCaJ68wwj7HKxKq2CILjCWdrw5RyBSc62nkp6R0cf+Rpv4RAWRExe/US2RYZczTNaEQmuaIZNxYD1GxmrJjxc1OAbi5JcMFU1VywFBLOI7nGrEFYRMnlNFtcVAlPKS/Ls5ssizCrV1gpQcNCEanvgjAyg4PQDOc55SnKRTanZTBgmXVTBotuwrIFJJU05V0caeBdaBHunoL9pDRfY0F1FWdwTHn9CWVw28g0XWaFKLsyRxErZLkhMJfmLOeh7BX6WWiUpmpbHzItAgcZCZqrTxAwJ7aUB3cnWg+8NSWijMdU55QNbkuFFflaQGz8YfBNriQqciiPxJC9NEff8RwbAONUdkOSUs6hWZPkC5ZqdIJX8t37bSUc7Nz9pHTcrHXXPrUGtzXPiuqRzYrKP5ioAO4/kpUSxf+nqpd0Ygp+QSzR6FkSDNb3LTOhkOlcQy3bPN+boaeUsPjRsN8BXBVcfmc64eopvJagic6xMfV7b37q/5f0BEAxMv2mnFFefnQB6GF46z0/vD5u8KC8/saM1zaYtdvsxR2Vde72n7LlvVb83QFkFXgJiDpXBmUL8Gq+Vsdb6gYHo27Qex11gTg39zX6umstDa7eVvrqKv877Y83/YFdjQD/4bam/vF+Of3X5uzpnBvaDF4lziazzM7JEwQ78MvtCbG5f1LdUwi1+ZARK1rQOCVqnb3yijO1wOxH275lV62hsrzffgX2n9Xe0F/rDDSABJFwVc1noA+Pje3x4LvGvN90+MwVScvm7QqxijzDy85FjbEVuB0RtM5hOd0/4Pvrb3zeqsa3qqfq/5v47dmXwre/ADRHd0qhDwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c0a966a7c3201f10635f36ec05013111"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Auto Close Inactive Orders">6c986627c3201f10635f36ec0501319b</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>709b466b-07b6-4586-9a3f-284ed2cf43ed</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:20:04</sys_created_on>
+        <sys_id>c3dae62bc3201f10635f36ec0501318e</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:36:27</sys_updated_on>
+        <ui_id>8f3f1790-25dc-439f-b48e-0a2516e296e3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UW2vbMBT+K8XPiZEvcS5vgxDYwxroRl+6ImTrOBHIsifLabKQ/74jW07TtOtCCYzB/HaOdb7L0Yce9p7g3syLgZNgGiRZFERRSEg4iYM0idIg5BEDCLyBp1gBeFJDVmqO9YbJxjb2+zGZpnGSpEMyTpNhPJokwymL8iGCAA+zPI6A+8JAcTjgHBd1Jdnu3o1jJ1sLyTUob/bwOPAqppHJgPZm+7NfZlcBlSwFiYPzMmsKUObm8xwxLnXRT9/1Ns5tWQ6suUOnwjbxl9UTkIEHWwOKA9LlTNYw8AqmODOl3nkzoxtsaGB8qeTueGItlOmcFmxbi5+IHxN7Lge0lrktHEvqNtQvpxQZLCsjStV1DEtlv7lSNoW67SzY3ULOGmlOdtvUiAeVlWxFdArzr+vy6a7nWwjVunNqZZkxeayYMVqkjYHaXgdIaJdSsKoSakUrXW5EO4xSCn8lsfBzWT4hZy1WymeZ1e3jgpi/wP68bd8zLayJLwiDw4fWPP3RWN7OhhNMW8+tYdpeFB6tMy0q8wmBN+BkHgYuxunovQBk0+f7PsF8jvKWhiQcR8GYVmBovaaEdjf/KrVL1/5YdL9Z8pvbjvxS4S+Gf2PEhfdFz2V3dLXsTv5Sdp2ifyy8f4osCd99s05uuk1pfRLX2jAD3xtCIj55HdGzvx9MKhSIaeCmQx1crLkHWAiQvH7DRB9VR0A3juD41F4tr0FC2u//i3vFF/fxF7lqS6w6CAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c3dae62bc3201f10635f36ec0501318e"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=6c986627c3201f10635f36ec0501319b"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=6c986627c3201f10635f36ec0501319b^sys_idNOT IN017a2ee7c3201f10635f36ec05013116"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">502c2eabc3201f10635f36ec05013168</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Auto Close Inactive Orders">6c986627c3201f10635f36ec0501319b</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:18:18</sys_created_on>
+        <sys_id>017a2ee7c3201f10635f36ec05013116</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:36:27</sys_updated_on>
+        <ui_id>709b466b-07b6-4586-9a3f-284ed2cf43ed</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51STW/bMAz9Lzonhj+TOLcCQ4EetgJd0ctQGLREJ8JkSZPkpJ6R/z4qdrKhx51sPpKP74mcmBmCHYJ/NQ/ey4Nm+x/vKyZ1xOh/Yhp6ZHsmA/aerdgJ1BDjaeJV0VZdJdZ815brsobduq7zdF1u67oqt6La7kTygtw44S8XahXSWwXj2/8z8KNUwuEi0oIjbQEd20+fUmG02ChoUdGghYH6paAwq0VXZ2nNi3xT5Gma78qs3RRtlosCUGyo7tb5tJj+9AaRnUJ356VPVJGnK4YfAbVAGtSB8rhiPWgBwbiR7YMbCHAI4lmr8V5xlDoQHYu1H17+Ju4sTWNhh+SI45y8h83ykDPMj0ZyfLZBGj0jAVq19HCjhl5/m+XHFWAHgwq3FRAyeOJDGzVHFYuk7vvRnF9uAx+lvvpbkspwUPcIQnCyHQL6uAZU2BNR04O1Uh8a68xJXptJS58cFAVJp8yZhsZzS4BH4Qk9ESSPhH+5wm/gZHTxlWio+XJ13/wa4tzZx6K4mU1TgedO2vBAdCdcxF3e473OTH4+DIFcehr4GrGn25XHxEhLlvxf6Gzczyj1L3b5AyQzuNsvAwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=6c986627c3201f10635f36ec0501319b"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=6c986627c3201f10635f36ec0501319b"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_6c986627c3201f10635f36ec0501319b"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_6c986627c3201f10635f36ec0501319b"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_6c986627c3201f10635f36ec0501319b"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>auto_close_inactive_orders</internal_name>
+        <label_cache>[{"name":"undefined","label":" - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records - Update Multiple Records","usedInstances":{"6cac8df6-9091-4646-b585-6823cfe8b061":[null]},"attributes":{}},{"name":"709b466b-07b6-4586-9a3f-284ed2cf43ed.item","label":"2 - For Each➛Order Record","reference":"x_2027317_pet_sh_0_order","reference_display":"Order","type":"reference","base_type":"reference","usedInstances":{"8f3f1790-25dc-439f-b48e-0a2516e296e3":["record"],"6cac8df6-9091-4646-b585-6823cfe8b061":[null,"conditions"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"c53b5f5d-c8b4-49a8-9920-4799547d578d.Records","label":"1 - Look Up Records➛Order Records","reference":"x_2027317_pet_sh_0_order","reference_display":"Order","type":"records","base_type":"records","usedInstances":{"709b466b-07b6-4586-9a3f-284ed2cf43ed":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Auto Close Inactive Orders</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Auto Close Inactive Orders">6c986627c3201f10635f36ec0501319b</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:25:38</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e82c2eabc3201f10635f36ec050131c5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:36:29</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=e82c2eabc3201f10635f36ec050131c5"/>
+    <sys_variable_value action="delete_multiple" query="document_key=e82c2eabc3201f10635f36ec050131c5"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=e82c2eabc3201f10635f36ec050131c5"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=e82c2eabc3201f10635f36ec050131c5^sys_idNOT INa02c2eabc3201f10635f36ec050131c7"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>e82c2eabc3201f10635f36ec050131c5</id>
+        <name>Auto Close Inactive Orders</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:25:38</sys_created_on>
+        <sys_id>a02c2eabc3201f10635f36ec050131c7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:25:38</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=a02c2eabc3201f10635f36ec050131c7"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=e82c2eabc3201f10635f36ec050131c5"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=e82c2eabc3201f10635f36ec050131c5"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e82c2eabc3201f10635f36ec050131c5"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=e82c2eabc3201f10635f36ec050131c5^sys_idNOT INec2c2eabc3201f10635f36ec050131d8"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Auto Close Inactive Orders">e82c2eabc3201f10635f36ec050131c5</flow>
+        <generation_source/>
+        <name>Daily</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:25:38</sys_created_on>
+        <sys_id>ec2c2eabc3201f10635f36ec050131d8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:36:28</sys_updated_on>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/31STUvDQBD9K7LnGjatn7kJInhQQUsvRcJkd9Iu7JebTTWW/ndnk7RoFcNe5s3Mm/ceWW6Zhgo1K9hcGWQTpmzEYEHPO4+ErrSSWMahZ8BKiC50rIihxQmrgzNzNF5DpOEadEOgCxIDK3LOJ2wDusWXrrmXxEUMFkxiHfn6LpX59SU/5Tm9E86L/lFXqoaIu8W/Q2KttAxoWbF8nTAPgQ7EdH571FJJwQzkGUrBxWxKH+fTq7O8uphV+VTOAPGcCI/i+Ck4/hHKd7v4EdFKlIcsfiUWEOST1d1hYk2BD9kY+GjUJ45UAWsk8QKH5qEsx1gGWKydEvjko3J2QCJUetwRTrfGPg4OUqBYQ6vjPlBC2ob40CfNScUoqX5Zu/fn/cE7ZXuDY1M7AfpQQYxBVW3EJiWOGg0RlQa8V3ZV+uA2ql8mLSbrY8tq7d7paKNWNgORhGcUEWR3hN/28AKCSi4eiIaWd7378q1Ndwcfo+JyME0DjQjKxxui2+x/xN3rF5pIyFzdAgAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>daily</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=e82c2eabc3201f10635f36ec050131c5^sys_idNOT IN602c2eabc3201f10635f36ec050131d6,682c2eabc3201f10635f36ec050131d7,e82c2eabc3201f10635f36ec050131d4"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Auto Close Inactive Orders">e82c2eabc3201f10635f36ec050131c5</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>709b466b-07b6-4586-9a3f-284ed2cf43ed</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:25:38</sys_created_on>
+        <sys_id>602c2eabc3201f10635f36ec050131d6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:36:29</sys_updated_on>
+        <ui_id>8f3f1790-25dc-439f-b48e-0a2516e296e3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VUy27iMBT9FeQ1RM6D8NiNipBG6hSpHXXTqSInvgFLzmNsh8Ig/n1uEgcQVB0qdYMmu/s49rkn5/plRwQnUxIAp+7EDRPf9X2PUm8cuHHox67HfQbgkj7JWQbYqSApFMd4zWRVJ3a7EZ3EQRjGAzqKw0EwHIeDCfPTAR4C3EvSwAfuCAPZfo84LnQp2fbZwjGTrITkCnIyfXntk5IpvMmAItPdWelaqpLFILH1seN6zt1syzrmRVJlkJtIdMl7i5zZSu/7DCsIqum4tE9gYyDngERSJjX0ScZyzkyhtmRqVIUJBYwvcrk9dKxEbtpBM7bR4g/eHNC6LwWcLLEiHMLICtSm0xkz7AlPTkylDnoVIgHdasIhZZU0d6e5tmFRGlHkLcSwWHboQlZZ/tAqQg4HnPyPSiMJKOs5a+btWOnTqnh77EjORd5IYkeURcLkIWLGKBFXpqazIyCh0ThjZSnyZVSqYi0aMFLJnKXEwEll8YZ3arHMHZbUvB1UlTlzzM+a9DNToh7iBx6D4H2f6K2+k0zr4yioYfS7qpm0g9kRokaFRoKocUINTpQozTe8ag2W+L5vlyEefuSwZHI01MmZx4XYRB71Rr47ikowkV5FNGoNdOH9hU1/bgGuoNctwM/mt79P1+7ARe7+FNt7aAt2A4ZftgHjW9oAO8bNr8C/jE+9D5/WEyc1XtcnpteGGfhVUerz8aXRz6qf8/sVrDq/zwVIrt+h2ZkdMqRlIGppnxneFnvPtnh49r/M9W5Im++GvP/fvP6vfwGuVtr4DAkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=602c2eabc3201f10635f36ec050131d6"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Multiple Records">9daf2a72c75100105312134c95c26073</action_type>
+        <action_type_parent display_value="Update Multiple Records">c40e2632c75100105312134c95c260f6</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9daf2a72c75100105312134c95c26073</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Auto Close Inactive Orders">e82c2eabc3201f10635f36ec050131c5</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>709b466b-07b6-4586-9a3f-284ed2cf43ed</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:25:38</sys_created_on>
+        <sys_id>682c2eabc3201f10635f36ec050131d7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:25:38</sys_updated_on>
+        <ui_id>6cac8df6-9091-4646-b585-6823cfe8b061</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+WXXW/bNhSG/4qha8ujJIqSclckCDCga4Aly03XCfxSQkCWXIlq6xj+7zuUKH/ISmq3ToBud9bhIfny8H1I+uPKUcK5cEJBM59GPo9CDyEPhYHnewHmSch9giLsTJ2CziVkaspymbYfU+cLzRsTrJc1XSyqEr7T7oesoFmoepHT5b3NemdToIU/qlxUsnAuPn6aOgtawXga+lysBk3Hqsspkzmk3hl5z6jVy8Vo7P1u38mHrqGshNHjTR35TctCSBCS0byWU2dOC0F1WS2dC101EKgkFTdFvtxkPKpCw4COyf1WqyeYNkYmL5OwMi67ts1nagvVhbMrquktjMx1U9lU/lgqLuuuJkJmtMn15W6sS7hZaFUWXZd2mbZ3mTfz4kNXEmczQL8vEGlqECEXZp1GuV1GdvtYfv2zV3mtirYktjEvOWxl/0W1rhRrtNGzchp1N1LrLjpabZnLOcyczsE9qnhIjVFUOxuIn88ecviYZXn5FVTW6qGYUW5WOoN9oLNriF+14XtaKTPsHzBM68BG/VWoz4383dgIMxTEhGE3yxLs4oB7boIJdllIkZARCzMWOOupcfNlTut6WzDYqfRzY5bblc8WKu1qbbrwSi30OxD1RdqarKeWLZG86F66dSsvC6HMuupxtv5uEArEahWhhGFCmIsiRlwcxsRNaJC5foyl8HmGAylmSsv5ev1PramWXcdKQiVqDU4+QPN1JjmN8iPq1FN+uVuoseJZ1A9i78cGsKj750IdI/Qrwd4t7OdZ3yv2Put75X4T1pMAYeSBe1mcBC7GXLiUh9SNY4p4ECSMCfIDrO+cZ9+hPnnRzbG/NW6mZC7SFvc97rdMFaVODVeqGmX32cTT+DtCcc/ftZFcP7uE/qKVc9CpZdcwvGxt4+TeNloKg3NRSML/J4YHVR9cu8O6vwmO3Iuxh0TiesKLXexRuHVJFsNNHAmfMC4wjl8VR4myOEwomNv3D82Noq2X67LSabd7OzQeYncyX0dI6Pm6MSxM2PI5VRawDruRl2zL5+Ali18Gy0b+c0/Zc2G1V+t9pPaq/TYv2ZiHSRZwFxMvMbeb58KFFrseJ4RHQnpZxl4VJ/qyl8XAuK1fd642E6M1P4SKTnQ5eToZrSPk9GjdwtyTu07PiMT+4dh6cPho7IOWqPBsRAX+eYhabZa5KeRIza18ZHazz38y+XSYDxbd6eCtx4g9aU7v1Dn99eGJEJx0JOyarWu5esZzr/UneGOmwaO4D7/Ng1jGBB7F1PUCnpgbGMGDOMlcgjhhlMUxEfgV/vwSPyKIJRTIpPiATBpuKUzTuuCpKGHkjKochk9lVZXVjj/Q4YHRznbyeXGEqt6kV2Vh3tZ+pCdG1qQsJr2s7wu3pwkry1zSYnCc3MHN9Nu11W/tTs52pOBf6ZI+G2rbSg9evbu1fhPeSBTGRPrU9TH87cTgMJdJzl2wXZARlHjI987I26d/AbgV2brKFQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=682c2eabc3201f10635f36ec050131d7"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Auto Close Inactive Orders">e82c2eabc3201f10635f36ec050131c5</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:25:38</sys_created_on>
+        <sys_id>e82c2eabc3201f10635f36ec050131d4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:25:38</sys_updated_on>
+        <ui_id>c53b5f5d-c8b4-49a8-9920-4799547d578d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VXbW+bMBD+KxGfNolFEPLS5dvUqNKktpHaql+6zjrAJN4cw7DJS6v89x3YEJTQLpGo1GoffXe+e+7lOczDs8VCa2ydRX3HAXdwNnIcz3Oc4dALwPV9bxj4jt/3LdsSsKBoqcDnFI9L4Fl+XpOe0xt57ogkVBE5Jw6J05CmaBIymXDY3BvLqREHc8bDlApr/PBoWwmk6FihZvy8pzoWGQefcjS9M9D2kKpNUh1JodOyy/q1zrVWaOxjx7boWlERUsQQAZfUthYgQlBxuqkkKYVwKvhOMGdCoUcrN15L9oRxz5zcLqKYVUC1rjoSUyEtjiag4FalWaCy1JgG85gFVOp6hDSCjKvzukwbTBPFYqGv6LT17ZhnC3Gty2FVDsqGoCSTCIImeaI5cpNGdDuPVzclygsmipoYJY8D4NUJlEqZn6kcz7NFOV2gI7KAJGFiRpI0XrLiMmJZdGccD92IxysMKtlMdCHIgXexrtC9QPmkEN9DyvIsrtBNMTIR4zghRLdQxllalHJJAp7JQpGCkNqXtbUtuZHnHKTcZY4lJ3+yHLeug8mY6KLlV4KUJeobulhSk9zWPoocA2c3ckEsQpajkDWGSAWK/sjwbvhl8BOxkSzBhGmI0Qtx8AuWoAGMZ7Lr0xkTAss3jS5BqtEENvLT50M+tea3TUIW1SgJeV4vR1OJDDUPZJdNDgw13daoiXl8JHJi8PfHzdPZpkvwD8oFo1eHbLCbJxmniuha1jh3yJaT5/wICOWcF1+2jr95CZUZ84hRHjZ9gS5yxd4XqPd/foHe5ZAjoJDo7jHBmSieEwj0rabfeX3Fft2bs2K8at+bXIZ7/5AD0FFx5+lkJhwBp2TCLcbu3Gk8DRDLfV+MzP6uL4WGAF5rBPB67RDguUqzKmRDzcsXZN7N0v4pt4d9exzB2gV320Swk2K6p8bsbQ8J7J3E4Pqwac3khZlr+an5AiPtt1wBc7xq4hHNX7Ji4YyqXfTSKozVCvjvJr2ZOFI2qkjvDZ6t/VdpO3R3FEWmkJRKbF793eri8+hwh7i2Fp+2Qo7AUpbjCtadmwpMI0KzRpDpdFb0pr5HvldSM+T9Fh+M7/ZLWjarkYNlzz7E3157RHj8C+5YUk/eEAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e82c2eabc3201f10635f36ec050131d4"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=e82c2eabc3201f10635f36ec050131c5"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=e82c2eabc3201f10635f36ec050131c5^sys_idNOT INe02c2eabc3201f10635f36ec050131d2"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">502c2eabc3201f10635f36ec05013168</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Auto Close Inactive Orders">e82c2eabc3201f10635f36ec050131c5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:25:38</sys_created_on>
+        <sys_id>e02c2eabc3201f10635f36ec050131d2</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:36:29</sys_updated_on>
+        <ui_id>709b466b-07b6-4586-9a3f-284ed2cf43ed</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51TXW+jMBD8L34miM8k5K1qVanSXSulVV9OFVpsk1hnbM42SSniv986EFr1sU+w493ZmcEMRHeu7Zx90TfWioMiuz9vARHKY/g+EAUNJzsiHG8sCcgJZOfrYaB5WuV1zlZ0W2WrrIDtqiiSaJVtiiLPNizfbFm451QbZscRR5mwrYT+9ecM9CgkM3wW2YJBbY4bshu+HQmGC+KC1UUcFTRN1mkSRck2i6t1WsUJS4GzNRJKqLjE1ofZ3Tezrm99aSYJM/BrntkvKD68iCQKCH93XDGO62uQlgekAcXAadOTnTMdAoYDe1KyXzqOQjmkI7733YoP3BhHkW+sORqifDpcynLOcYLrO3DwjNTUdWZupUctKLdTFIzX0El3+xWbGp5aJ7SaRhxU8jqtZdeoxykJshBcPxsinUURvPVGvfTZR/181Of9VeW9UJdQ5kOpKcilAueMqDrn9QyES94gUdlA2wp1KFujT+IyjFqa8CCxCGupz7jUX9EQqBceYq4Q3iN+d4FfwQjv4jfS4PAYENvbWwnWfnrBEMt/nVcyOZs9lFMMfoQa0bobXHDis9zxzd/6iXvJlAqLEl489nD9V/xBjzdI0K/QWZu/XvwnNv4HsnjU3XUDAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=e82c2eabc3201f10635f36ec050131c5"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=e82c2eabc3201f10635f36ec050131c5"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_e82c2eabc3201f10635f36ec050131c5"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_e82c2eabc3201f10635f36ec050131c5"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_e82c2eabc3201f10635f36ec050131c5"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>6c986627c3201f10635f36ec0501319b</sys_id>
+        <latest_snapshot>e82c2eabc3201f10635f36ec050131c5</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=6c986627c3201f10635f36ec0501319b^sys_idNOT INb82c6eabc3201f10635f36ec0501310f"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan/>
+        <plan_id>6c986627c3201f10635f36ec0501319b</plan_id>
+        <snapshot>e82c2eabc3201f10635f36ec050131c5</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:25:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b82c6eabc3201f10635f36ec0501310f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:25:39</sys_updated_on>
+        <trigger display_value="">7c2c6eabc3201f10635f36ec0501310b</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=6c986627c3201f10635f36ec0501319b"/>
+</record_update>

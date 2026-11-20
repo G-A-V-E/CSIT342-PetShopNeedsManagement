@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Place a Pet Shop Order">a258d7e7c3641f10635f36ec05013139</sc_cat_item>
+        <sc_category display_value="Pet Shop Needs">565857e7c3641f10635f36ec050131d1</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 18:38:50</sys_created_on>
+        <sys_id>6658d7e7c3641f10635f36ec05013157</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Pet Shop Needs.Place a Pet Shop Order</sys_name>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name>sc_cat_item_category_6658d7e7c3641f10635f36ec05013157</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 18:38:50</sys_updated_on>
+    </sc_cat_item_category>
+</record_update>

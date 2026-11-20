@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=6901000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Sends new orders to Pet Shop managers for approval and updates the State.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>order_approval</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Order Record","reference":"x_2027317_pet_sh_0_order","reference_display":"Order","type":"reference","base_type":"reference","usedInstances":{"56fa797a-66ed-44cd-8e35-b0da410937b2":["record"],"1f5eb668-3bbf-4f5e-82ac-f4cc5565bf28":["record"],"c225c43d-1db4-4e2d-bb25-23964b2ff1a1":["record"],"61c071d7-9706-423a-9173-e9b6d662b6ac":["record"]},"attributes":{}},{"name":"{{static.9f0313b9c3a01310635f36ec0501313f}}","label":"Alexandar Wright","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"56fa797a-66ed-44cd-8e35-b0da410937b2":["approval_conditions"]}},{"name":"{{static.71f3137dc3a01310635f36ec050131ad}}","label":"Elena Rostova","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"56fa797a-66ed-44cd-8e35-b0da410937b2":["approval_conditions"]}},{"name":"56fa797a-66ed-44cd-8e35-b0da410937b2.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"0f65b80a-6a47-477d-b7b2-fdd1ad698b5f":["condition"],"2167d174-1fd3-4a48-a776-9de6c98c686e":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"1f5eb668-3bbf-4f5e-82ac-f4cc5565bf28.record","label":"3 - Update Record➛Order Record","reference":"x_2027317_pet_sh_0_order","reference_display":"Order","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>4d1d92efc3acdb10635f36ec05013109</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Order Approval</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>7242fe67c3601f10635f36ec050131d9</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 13:57:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2df7da67c3acdb10635f36ec0501312a</sys_id>
+        <sys_mod_count>31</sys_mod_count>
+        <sys_name>Order Approval</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name>sys_hub_flow_2df7da67c3acdb10635f36ec0501312a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:52:36</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>5f4232a7c3601f10635f36ec05013151</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=2df7da67c3acdb10635f36ec0501312a"/>
+    <sys_variable_value action="delete_multiple" query="document_key=2df7da67c3acdb10635f36ec0501312a"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_2027317_pet_sh_0_order">state=-5<item display_value="Pending Approval" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="-5"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:52:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7242fe67c3601f10635f36ec050131d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:52:33</sys_updated_on>
+        <table>x_2027317_pet_sh_0_order</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>2df7da67c3acdb10635f36ec0501312a</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:52:33</sys_created_on>
+        <sys_id>b642fe67c3601f10635f36ec050131da</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:52:33</sys_updated_on>
+        <trigger display_value="">7242fe67c3601f10635f36ec050131d9</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=2df7da67c3acdb10635f36ec0501312a^sys_idNOT INb642fe67c3601f10635f36ec050131da"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=2df7da67c3acdb10635f36ec0501312a"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=2df7da67c3acdb10635f36ec0501312a^sys_idNOT IN65f7da67c3acdb10635f36ec0501312f"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>2df7da67c3acdb10635f36ec0501312a</id>
+        <name>Order Approval</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 13:57:30</sys_created_on>
+        <sys_id>65f7da67c3acdb10635f36ec0501312f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 13:57:30</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=65f7da67c3acdb10635f36ec0501312f"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=2df7da67c3acdb10635f36ec0501312a^sys_idNOT IN6f3816a7c3acdb10635f36ec050131af,833816a7c3acdb10635f36ec05013108"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Order Approval">2df7da67c3acdb10635f36ec0501312a</model>
+        <model_id>2df7da67c3acdb10635f36ec0501312a</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_2df7da67c3acdb10635f36ec0501312a</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 13:58:44</sys_created_on>
+        <sys_id>6f3816a7c3acdb10635f36ec050131af</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 14:19:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=6f3816a7c3acdb10635f36ec050131af"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Order Approval">2df7da67c3acdb10635f36ec0501312a</model>
+        <model_id>2df7da67c3acdb10635f36ec0501312a</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_2df7da67c3acdb10635f36ec0501312a</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 13:58:42</sys_created_on>
+        <sys_id>833816a7c3acdb10635f36ec05013108</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 14:19:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=833816a7c3acdb10635f36ec05013108"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=2df7da67c3acdb10635f36ec0501312a"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2df7da67c3acdb10635f36ec0501312a"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=2df7da67c3acdb10635f36ec0501312a^sys_idNOT IN8338d2a7c3acdb10635f36ec050131fe"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Order Approval">2df7da67c3acdb10635f36ec0501312a</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 13:58:42</sys_created_on>
+        <sys_id>8338d2a7c3acdb10635f36ec050131fe</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 14:19:50</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/bNhT9K4KeNsABKMmO47x1SYoF6BrAcbeHLBAokbSF0ZQrUkrdIv99l/qwZX04dqS0zksAkczluYfnnkv64YfJsUe5eWnOsMepOTADoWgkMJ+tVxSGlR52BV7quSUWBKswWpuXKorpwGRRuJzR5YpjBYsZ5hIGw4jQyLy0BmaCeUzv1/KWQCT4/zRMHtPMp+H7m2sje+xYY3dFlSsXLnKzGAOTBBKCr//OV97lw/4i4CSiwrx8eByYKxxBYKU3/VGZCvTOPvPxxKbIdyzHthGyL4aWd+54lk0cTBGCgFUWKkhVAxnbNOk3RQWhZMNAjaeIYnIn+HqzYgE0Z5ws8TcZfIfoF0ivYxSw+zSb23y6OQ/ZsL8IA5/erVQQimwkw5lNhjxeis8Zfs0gZTjmqmAQRmIJ8ehKQ9YgckTsfhE+TYsNPwYizS6f5KGP+eYLKxUFXqyo1ISzgAP1bsaNDOMoRT+9ubqbXrv/fJhd/Xkzdac397Pp7dXs5tp8TvNyv8Y6YoYwx+Jm6Txvjv1jQLk+QBEvvfTcpR8FK/XBV0FS6O15sNXwVShIkLJS07FfTMldHRfZ7xMyQq1S9ks7FnKWCoL8GyPkkLPR0WI9P8eYUNwiVo+VxFpOtwGPasi8nNI+2eYjh+h2iNAvUm7uQa8V7jIklF9vw5kwOZ+DlAOxipVm6wkLJV0VupgQt8SjXgqYXlJylltdzi8LOYoFhHA3J1SXc0rkhtFPgYQEHqAY7+nXODuGM3AmVpCX7gDL2ad8h2ksjBBOFv4YfhwBd8oo3I7dLvE8pxwCcuqrkkrYF1n++iuQMhDzUhJtGFLOahA2u4P4jCLhDIrsiOWxz0qvH0lS4bbSq46ufMtizKPMRmNd9xZyPGahMRphRhyEfLtU+XUwrShVRTBv4gDH1b9MpcoPUGKV4hw8KtfKQTJKdjVYkKAlktvMVT/QrJ6g2RpaxS6do/xyI8ts+HpXnftS6/mCgEmC4T/IobapFxzgj4yHT2DV3b3Rw/5/8yiMBam6k97CCISxXWH8ltP5+9v5JAsjuh/P7opTcsjtoRSyxmLdgzc6zPImdEgRWKIDbuiNJhPPxzZj4/Mxta2KN25hNGJ7F574gviSJvW2+WOjcJImvR3hjB0A1lzyaIDd/TEXZqM7ZnPvwwefFlS4ADVyuXa6mh3OeUBoMddvtde2Trb13bXi2cXEH1njsT+GNxBUPBtSD1tDe4Qn43PnYlSp+BqUfTBVAzM/5WUk1zIF0uIGX2T+68Ypve/fUraSKqXbUeceLuDSm4bA2Z6lxqlPyUg9JoyMz6E4u92uM+4p9MP0tfxGzfwQUPrYjZ+KygvVona5ACR/wPgOEn1lbeHs5F5nFUUlu7l2fp3R4cVowpxmP2KTJj/agmmHefJ3kQPrJ2mtxKZLyaH6TxrLqPUW8QoJV2RSvl7suf/0RYrVOyn225HidL5zFbXY+iR9Ddh31O/SS0iPTU9DoG7Iyl5+HRowYcCeRsCM/DdNSgxvbagFBYY53LVhf0OD6Wrie3pMHdlG378UV3a3r7U+GDbyq9npdbWKbvp9W1MyxqOR03LTnlTf1k2AXsB78j3u6JpJmkpwb6M7Lm41ZmOrK0l2VxEHNrFes27uZN2ybuxlL2XdvUvt+2WgAcWJ9p/H/wF30GhC3R8AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=2df7da67c3acdb10635f36ec0501312a^sys_idNOT IN10cbda2fc3acdb10635f36ec0501316a,a8e8dae7c3acdb10635f36ec050131e5,ce227a67c3601f10635f36ec050131fe"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Order Approval">2df7da67c3acdb10635f36ec0501312a</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>0f65b80a-6a47-477d-b7b2-fdd1ad698b5f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 14:14:05</sys_created_on>
+        <sys_id>10cbda2fc3acdb10635f36ec0501316a</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:52:31</sys_updated_on>
+        <ui_id>1f5eb668-3bbf-4f5e-82ac-f4cc5565bf28</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K0HPxlh2mrZ5GwuBPayBbvSlK0KWbhKBLHuynCYL+e+7suU0Tbc2lEAZTG/3Q+eec3XQ/ZYoScZkCDKh13QkMpplaZKkV0Oaj7KcpjLjAJRExPACsNOCKK3EeMV14xPb7WcL3IFkNBaNtWDcbod1qepK881daMOMWCotsU7G9w8RqbhFRAeWjLdHJbepgGmeg8aLk1I0BYIOvkwQ41S2/e3bnu4xfT8DYxnQmfJJLHk+NIkIrB0YCThuznUNESm4kdyVdkPGzjaYQNVyZvRm37FUxnVKC76u1S/EHya+bw4oTYQt7EMWNtQvp1QCZpVTpekyjue631ypm8LcdBL8bmHOG+0OdtvUiAeVp+xJdAzn35bl420/b6pMqy6w1aXgeh9x56zKGwe1fw7Q0C6l4FWlzIJVtlyp9jJSKeKFxiCe6/IRZ9ZqYWIuPO8YF8TjKeYnbfqOW+VFfEUYvLxrxbOfjZ/byQiEWau5Fczah8LWWlhVuU8IvIJAcxcFu+YXrxlAXD+99wHmk2XXLE3Sy4xesgocq5csYd3Lv3DtLKTfZ93vfvjgpht+KvFnl/8iJJj3WS549+Js3r36IO8GRv+Yed+ybJK++mcdvHTr0vrArrXD7/VHkySZpC8telR9p1OhQEwHgw41OplzDzBVoGX9BxG9VcMAtgoD9l/t2fxKR0l7/v+4Z/xxH34DJi9+byIIAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=10cbda2fc3acdb10635f36ec0501316a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Order Approval">2df7da67c3acdb10635f36ec0501312a</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 14:01:32</sys_created_on>
+        <sys_id>a8e8dae7c3acdb10635f36ec050131e5</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:52:31</sys_updated_on>
+        <ui_id>56fa797a-66ed-44cd-8e35-b0da410937b2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y32/iOBD+V6o8U87BJATeqqsq7enuKrXdfSlVZOxJ8co42cTplkP87zdOHEihzaIuq+5W+4Lk8fz4ZubzxOZ25UnhTbxRlAxgPB6QmU8IJSQKOIkozOgoHFHGidfzNFsAaubA01zg+oGp0gpWqz9zYAZE7Pd5meegzXqN+0IWmWLLT04NJXwulcB9b3J71/MylqNHA7k3We1smWUGsWIzUGh4nvJygU5PPpyjj0PRNtZXDdxd+DYGroXzHksrxC2Lh/Q8eDSgBWC0hKkCet6CacFMmi+9iclLFGDS4lKr5UZjLrWpE12wx0L+h+7pwOolgJlxV4TNMnYFamqTSg6XmZGpriWGzVRTuFSVC/1vnYEtLSSsVKZV2rJAf5BZyBZEjTC5nqdfr5p4F1JXyTm0KuVMbVbMmFzOSgOF7QYoqGqyYFkm9X2c5emDrIwRyqJ/r3DRT1T6FWMW8l73Gbe4+1gg1r9A+Xkl/sRyaZP4B92g8bpKPv5S2rh1Gg5wXOVcJ4xaBc9lZs7Q5wM4hOueI+qMd7aebztdu9vy9DEekMGI+qM4AxMX85jEdbv3qHrpxK/j642Ne1I1q3cw5ifG+zk4slbLWNeuHVf9bq46ySFkjcjbkNUh+sXY+i2iwjCkAf6MEkr8gU8iCKOIjwnjURgGQ7ptMsZDxEzF2KQCfW8pe8Qpeo0V0/cNIw8A1xieOXQnVw26F2E7lhZNKMfQwdEY6oe/KEVLebNTm1ry9253fgyXbbiPWn4p4YPtfjiYhWMSiVORkNnpMKLBKeNATiH0AwhEyAOffjf/id819ET0DJESCap9s2g29o9Ba+d1x+HChnoypA/Au3ckLhzglxJxB6Ja7ozt4x2KiJA3OhXv95bBO8kAreH9OS1z3cHdeC6LqqUvcrilcSwuHwC/Mf6rxr9L5d20OphMfzP5J2byMOikAjwzvXiqhbT4ihaf65kHxZlefrxdrQrDjOT9cUKoT2djThnxqU/wVpHQEDgJ7JIma8TR6I78BEUj8bwuE+v13WV+BZ+Bmx8bZf8ovq/kXjdFtve8UkHRTJID6LN5aTu7Tjq5ObK9OzojN0uGx3p4v90oeZ+vGd7Jg2S87bsosRzMtF/eq6lXg5x6k6mnUw1Trzf1rFZsCVGJUQPBbTYq2Wpdr8ucOXO/tdzaCrYsKs2Cz0EgpSrpE0nNcyc/5t9T1y7AyTmi/uNGtr7C367Z5j+usrZ/tozNs6rJpK6bbH+Dg6N9g4e/j83OwynePDbwk4sD6NVn6e5/6h4Un20VAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a8e8dae7c3acdb10635f36ec050131e5"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Order Approval">2df7da67c3acdb10635f36ec0501312a</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>2167d174-1fd3-4a48-a776-9de6c98c686e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:51:57</sys_created_on>
+        <sys_id>ce227a67c3601f10635f36ec050131fe</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:52:31</sys_updated_on>
+        <ui_id>61c071d7-9706-423a-9173-e9b6d662b6ac</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K0HPxsh2mrZ5GwuBPayBbvSlK0KWbhKBLHuynCYL+e+7suU0Tbc2lEAZTG/3Q+eec3XQ/ZYoScZkCJIm18lIZEmWpZSmV8MkH2V5ksqMAyQkIoYXgJ0WRGklxiuuG5/Ybj9b4A4kS2LRWAvG7XZYl6quNN/chTbMiKXSEutkfP8QkYpbRHRgyXh7VHKbCpjmOWi8OClFUyDo4MsEMU5l29++7eke0/czMJYBnSmfxJLnk9CIwNqBkYDj5lzXEJGCG8ldaTdk7GyDCVQtZ0Zv9h1LZVyntODrWv1C/CH1fXNAaSJsYR+ysKF+OaUSMKucKk2XcTzX/eZK3RTmppPgdwtz3mh3sNumRjyoPGVPomM4/7YsH2/7eVNlWnWBrS4F1/uIO2dV3jio/XOAhnYpBa8qZRassuVKtZeRShEvNAbxXJePOLNWCxNz4XnHuCAeTzE/adN33Cov4ivC4OVdK579bPzcTkYgzFrNrWDWPhS21sKqyn1C4BUEmrso2DW/eM0A4vrpvQ8wnyy7ZilNL7PkklXgWL1klHUv/8K1s5B+n3W/++GDm274qcSfXf6LkGDeZ7ng3Yuzeffqg7wbGP1j5n3LsjR99c86eOnWpfWBXWuH3+uPhtJMDl9a9Kj6TqdCgZgOBh1qdDLnHmCqQMv6DyJ6q4YBbBUG7L/as/k1GdH2/P9xz/jjPvwG2U7sNyIIAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ce227a67c3601f10635f36ec050131fe"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=2df7da67c3acdb10635f36ec0501312a"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=2df7da67c3acdb10635f36ec0501312a^sys_idNOT INf6f1f267c3601f10635f36ec050131fd,fcead2a7c3acdb10635f36ec05013198"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">de42be67c3601f10635f36ec050131c4</block>
+        <comment/>
+        <connected_to>0f65b80a-6a47-477d-b7b2-fdd1ad698b5f</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Order Approval">2df7da67c3acdb10635f36ec0501312a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:51:11</sys_created_on>
+        <sys_id>f6f1f267c3601f10635f36ec050131fd</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:52:31</sys_updated_on>
+        <ui_id>2167d174-1fd3-4a48-a776-9de6c98c686e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V247TMBD9FeTntMqll23fVqCVkICV2NW+wCqa2JOtwbGD7bRbqv4741zaCrqiQogn3pJjz8w5J2eUHTONrxvv7s21c/JJs+Wnx4hJHTB63jEp2JKVMZTJgic8S2dZGsfp1SQpZlmRpCIDhJRFTEOFdJMbLaSXRuctELE1qCYc0KOQrlawfTgifCWVsNhPrcFSjUfLlrufjvy2xlxBgYoK77yV+onKL+U2FL4eyL161yIvsw7zCHfDJGNFoJXEEcNnj1ogjS5BOYxYBVqAN3Z7QCyCuNXqCKyk9p3iCp6d/E690+k0XCyRNPLejsNr3ls1uGQkx9s6EOwQD4UaLDSqqfSHTkcwGUtolD8xuXHUD+tAOrDoKZV3K7P5OAy8kboV2B8qw0Ed3sCTDUXj0YUPgworapRXUNdkTl5bs5ZtMXGpxk+KXsalMhsaGhI1Bh6Ij8kjGN8Q/qaFH8DKoOI9taHijmYBTvK8TR+185Yk7Ftb8m9NINQJ7KXknRt0wXEra39Nc9bYs95Hl0U3OROCk9TudtNZCfPFHEazGYrRZMLF6Aqz6aiIBUySeJHNi3RMGsgFULnz4HG//9zEcUbp/YLcU1J+if7favsP9ic5tz/nTXthadLfLE34zBfuTBzH/5fmdGmky7vw99ra4X+8M48h+N0E1+VGIJeOiNwH7O3wVwgHWwqA5KfQxtivQcIR2/8A9UVxel8GAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">4fec1eafc3acdb10635f36ec050131cf</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Order Approval">2df7da67c3acdb10635f36ec0501312a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 14:10:17</sys_created_on>
+        <sys_id>fcead2a7c3acdb10635f36ec05013198</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:52:31</sys_updated_on>
+        <ui_id>0f65b80a-6a47-477d-b7b2-fdd1ad698b5f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UTW/bMAz9K4PPieGP2GlyCzYUGLCtwFr0shUGLdGJMFnyJDlpFuS/j/JHWrQJNgw97mY9iuR71KMPgW5d0zp7p1fWirUKlt8eJoFQHqPvQ6CgxmAZMK24cEKrogMmwRZk6wOrpjF6i5wgLmwjYX//OsI2QnKDQ/UGDNVwaILl4UXI7RssJJQoqcCtM0KtKV1wOlURVPGCxSxN8jSJouRqFpd5WsYJTwEhpXtj4vuR7LtPHTK5qML3I9yOnbThnlYcTQJ8dKg40V9WIC1OghoUB6fN/oQYBH6j5BOwEcpRucBffrTiF9VOssxfrJA0MuyDp2MxjKyH2UYLhjeNJ9gjDko55DAt21p96XX4YWMFrXTjsAlpLdXDxpP2LAZK1e1G776ODa+F6gQOQakZyNMJHI2hbB1a/zAosaZCRQ1NQ8Mp/GOKLpm41OFa0iGspN5RU++cEJgnHtKMILwm/EMH34MRXsVnKkPJPc0SrGBF5zIq5wxJOHZjKX62nlAvcJBS9NOgC5YZ0bgV9dniwPo4eW3RZ+48HLK8gvliDtM8Rz6dzRifXmGaTcuIwyyOFum8TELorAqysA4cHo/f2yhKOVy09luVfYu9WEBWZXGUnd+LWX5uL85sxOVlSP6wDP75/nIXoij6vwzPl0HYojf1oK1r/s+78OCN33ewvW84MmGJyJ3HPo5/dR/YkwEEew7ttPnhJTxhx98AJ92jHwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=2df7da67c3acdb10635f36ec0501312a"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=2df7da67c3acdb10635f36ec0501312a"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_2df7da67c3acdb10635f36ec0501312a"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_2df7da67c3acdb10635f36ec0501312a</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 13:58:44</sys_created_on>
+        <sys_id>573816a7c3acdb10635f36ec0501316c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 13:58:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_2df7da67c3acdb10635f36ec0501312a</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 13:58:44</sys_created_on>
+        <sys_id>6f3816a7c3acdb10635f36ec050131b6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 13:58:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_2df7da67c3acdb10635f36ec0501312a"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_2df7da67c3acdb10635f36ec0501312a"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Sends new orders to Pet Shop managers for approval and updates the State.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>order_approval</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Order Record","reference":"x_2027317_pet_sh_0_order","reference_display":"Order","type":"reference","base_type":"reference","usedInstances":{"56fa797a-66ed-44cd-8e35-b0da410937b2":["record"],"1f5eb668-3bbf-4f5e-82ac-f4cc5565bf28":["record"],"c225c43d-1db4-4e2d-bb25-23964b2ff1a1":["record"],"61c071d7-9706-423a-9173-e9b6d662b6ac":["record"]},"attributes":{}},{"name":"{{static.9f0313b9c3a01310635f36ec0501313f}}","label":"Alexandar Wright","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"56fa797a-66ed-44cd-8e35-b0da410937b2":["approval_conditions"]}},{"name":"{{static.71f3137dc3a01310635f36ec050131ad}}","label":"Elena Rostova","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"56fa797a-66ed-44cd-8e35-b0da410937b2":["approval_conditions"]}},{"name":"56fa797a-66ed-44cd-8e35-b0da410937b2.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"0f65b80a-6a47-477d-b7b2-fdd1ad698b5f":["condition"],"2167d174-1fd3-4a48-a776-9de6c98c686e":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"1f5eb668-3bbf-4f5e-82ac-f4cc5565bf28.record","label":"3 - Update Record➛Order Record","reference":"x_2027317_pet_sh_0_order","reference_display":"Order","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Order Approval</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Order Approval">2df7da67c3acdb10635f36ec0501312a</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 14:19:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4d1d92efc3acdb10635f36ec05013109</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:52:33</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=4d1d92efc3acdb10635f36ec05013109"/>
+    <sys_variable_value action="delete_multiple" query="document_key=4d1d92efc3acdb10635f36ec05013109"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=4d1d92efc3acdb10635f36ec05013109"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=4d1d92efc3acdb10635f36ec05013109^sys_idNOT IN0d1d92efc3acdb10635f36ec0501310b"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>4d1d92efc3acdb10635f36ec05013109</id>
+        <name>Order Approval</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 14:19:51</sys_created_on>
+        <sys_id>0d1d92efc3acdb10635f36ec0501310b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 14:19:51</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=0d1d92efc3acdb10635f36ec0501310b"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=4d1d92efc3acdb10635f36ec05013109^sys_idNOT IN491d92efc3acdb10635f36ec05013120,851d92efc3acdb10635f36ec0501310d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Order Approval">4d1d92efc3acdb10635f36ec05013109</model>
+        <model_id>4d1d92efc3acdb10635f36ec05013109</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_4d1d92efc3acdb10635f36ec05013109</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 14:19:52</sys_created_on>
+        <sys_id>491d92efc3acdb10635f36ec05013120</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:52:32</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=491d92efc3acdb10635f36ec05013120"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Order Approval">4d1d92efc3acdb10635f36ec05013109</model>
+        <model_id>4d1d92efc3acdb10635f36ec05013109</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_4d1d92efc3acdb10635f36ec05013109</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 14:19:51</sys_created_on>
+        <sys_id>851d92efc3acdb10635f36ec0501310d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:52:32</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=851d92efc3acdb10635f36ec0501310d"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=4d1d92efc3acdb10635f36ec05013109"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4d1d92efc3acdb10635f36ec05013109"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=4d1d92efc3acdb10635f36ec05013109^sys_idNOT INd51d92efc3acdb10635f36ec0501313b"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Order Approval">4d1d92efc3acdb10635f36ec05013109</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 14:19:52</sys_created_on>
+        <sys_id>d51d92efc3acdb10635f36ec0501313b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 14:19:52</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/bNhT9K4KeNsABKMmO47x1SYoF6BrAcbeHLBAokbSF0ZQrUkrdIv99l/qwZX04dqS0zksAkczluYfnnkv64YfJsUe5eWnOsMepOTADoWgkMJ+tVxSGlR52BV7quSUWBKswWpuXKorpwGRRuJzR5YpjBYsZ5hIGw4jQyLy0BmaCeUzv1/KWQCT4/zRMHtPMp+H7m2sje+xYY3dFlSsXLnKzGAOTBBKCr//OV97lw/4i4CSiwrx8eByYKxxBYKU3/VGZCvTOPvPxxKbIdyzHthGyL4aWd+54lk0cTBGCgFUWKkhVAxnbNOk3RQWhZMNAjaeIYnIn+HqzYgE0Z5ws8TcZfIfoF0ivYxSw+zSb23y6OQ/ZsL8IA5/erVQQimwkw5lNhjxeis8Zfs0gZTjmqmAQRmIJ8ehKQ9YgckTsfhE+TYsNPwYizS6f5KGP+eYLKxUFXqyo1ISzgAP1bsaNDOMoRT+9ubqbXrv/fJhd/Xkzdac397Pp7dXs5tp8TvNyv8Y6YoYwx+Jm6Txvjv1jQLk+QBEvvfTcpR8FK/XBV0FS6O15sNXwVShIkLJS07FfTMldHRfZ7xMyQq1S9ks7FnKWCoL8GyPkkLPR0WI9P8eYUNwiVo+VxFpOtwGPasi8nNI+2eYjh+h2iNAvUm7uQa8V7jIklF9vw5kwOZ+DlAOxipVm6wkLJV0VupgQt8SjXgqYXlJylltdzi8LOYoFhHA3J1SXc0rkhtFPgYQEHqAY7+nXODuGM3AmVpCX7gDL2ad8h2ksjBBOFv4YfhwBd8oo3I7dLvE8pxwCcuqrkkrYF1n++iuQMhDzUhJtGFLOahA2u4P4jCLhDIrsiOWxz0qvH0lS4bbSq46ufMtizKPMRmNd9xZyPGahMRphRhyEfLtU+XUwrShVRTBv4gDH1b9MpcoPUGKV4hw8KtfKQTJKdjVYkKAlktvMVT/QrJ6g2RpaxS6do/xyI8ts+HpXnftS6/mCgEmC4T/IobapFxzgj4yHT2DV3b3Rw/5/8yiMBam6k97CCISxXWH8ltP5+9v5JAsjuh/P7opTcsjtoRSyxmLdgzc6zPImdEgRWKIDbuiNJhPPxzZj4/Mxta2KN25hNGJ7F574gviSJvW2+WOjcJImvR3hjB0A1lzyaIDd/TEXZqM7ZnPvwwefFlS4ADVyuXa6mh3OeUBoMddvtde2Trb13bXi2cXEH1njsT+GNxBUPBtSD1tDe4Qn43PnYlSp+BqUfTBVAzM/5WUk1zIF0uIGX2T+68Ypve/fUraSKqXbUeceLuDSm4bA2Z6lxqlPyUg9JoyMz6E4u92uM+4p9MP0tfxGzfwQUPrYjZ+KygvVona5ACR/wPgOEn1lbeHs5F5nFUUlu7l2fp3R4cVowpxmP2KTJj/agmmHefJ3kQPrJ2mtxKZLyaH6TxrLqPUW8QoJV2RSvl7suf/0RYrVOyn225HidL5zFbXY+iR9Ddh31O/SS0iPTU9DoG7Iyl5+HRowYcCeRsCM/DdNSgxvbagFBYY53LVhf0OD6Wrie3pMHdlG378UV3a3r7U+GDbyq9npdbWKbvp9W1MyxqOR03LTnlTf1k2AXsB78j3u6JpJmkpwb6M7Lm41ZmOrK0l2VxEHNrFes27uZN2ybuxlL2XdvUvt+2WgAcWJ9p/H/wF30GhC3R8AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=4d1d92efc3acdb10635f36ec05013109^sys_idNOT IN091d92efc3acdb10635f36ec05013138,811d92efc3acdb10635f36ec05013137,aa42fe67c3601f10635f36ec05013161"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Order Approval">4d1d92efc3acdb10635f36ec05013109</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>0f65b80a-6a47-477d-b7b2-fdd1ad698b5f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 14:19:52</sys_created_on>
+        <sys_id>091d92efc3acdb10635f36ec05013138</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 14:19:52</sys_updated_on>
+        <ui_id>1f5eb668-3bbf-4f5e-82ac-f4cc5565bf28</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VUXWvbMBT9K0HPxthxmrZ5GwmBQddAO/LSFSFL14lA/pgkp8lC/vuubdkxSelS6EuY3+6XdM7xuXrZEynIhIxABOF9OOZRGEXDIBjejcJ4HMXhUEQMICQeyVgK2KmB51pgvGGqrBL7/VQDsyBo6PNSa8js4YB1IU2h2G7p2jDD11IJrJPJy6tHCqbxRAuaTPYnpUshKRaDwtanFtMpRrsrqljkvEwRF5Vt8sFNzlxl8H2GFRyq4ISBR2BrIROAQBKmDHgkZZlgNtc7MrG6xASSFotM7bqOtcxsQzRlWyP/4M2joOpLAJlxJ0IXUidQk05mzLJnPJnbUnd65ZKDaTQRkLBS2Wk/1zQsCivzrBmxLFbtdK7KNHtsFCHdAb3/URoEAUXFs0Le0Eqe1/nbUwtyLrNaEkdR5ZypLmLWahmXtoKzJ6Cg1jhlRSGzFS10vpH1MEJJ/ZXCwE9U/oZ3GrnKfMYr3D6qyvw55md1esm0rEj8wGNw+OARszNTxYw5UkEN6e+yQtIQcxRorUItAa2dUA1zLQv7Da/agAN+8Jzp45uPHMbvj4bqnXk0/pYOg+FtFN7SAiw1axrQxkBn3l+49OcW4AJ47QL8rH/7+3DdDpzlHvqzg8em4Dbg5ss24O6aNsDRuPoV+Jfxg+GHT2vPSbXXTc/0xuJT/6sMgkiE50Y/qX7O7xegav0+l6CEeQdma3ZIEZYF2sA+MbwrDpau2D37X+b6cBzU3xV5/795/V//AsL5s6j0CAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=091d92efc3acdb10635f36ec05013138"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Order Approval">4d1d92efc3acdb10635f36ec05013109</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 14:19:52</sys_created_on>
+        <sys_id>811d92efc3acdb10635f36ec05013137</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 14:19:52</sys_updated_on>
+        <ui_id>56fa797a-66ed-44cd-8e35-b0da410937b2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXW/aMBT9K5WfKXMICYG3qqjSpm2V2m4vpYqM7RRPJslipyuL+O+7iZ2PQctgog9d94J0v+xzL+c4Tm4LJBiaoFEQDfh4PMBzB2MX48CjOHD53B35I5dQjHooJksOmRmnScbAfiAyLx1FcZ5xojkLnT7Ns4zHer2GOBMqlWT11aaBhy6EZBBHk9u7HkpJBitqnqFJsRHaF5Ikcy4h9arGtIlRr9LSZgnNl4ArFLXzo62c2sjJ+ylEoKiEg3uIP2oeMw44IiIV76EliRnRSbZCE53l4ICe2WUsV03GQsTa9Lkkj0r8hI3dQZkXcWiM2hk0ZmjnY9zRlGhyDStTnWfNuBJBuTIjYTwiudTnXZ9JuEy1SGJToslc1tWJzJfxZzMQ1CzQ+TtyBSB4WvZZIjdtRdeL5MdVDfJCxNVEbIsyoUQ2FtE6E/Ncl3AKxCWvRrwkaSri+zDNkgdRFQOUZf9egtGPZPID9lTiPu4TWuLuw1RJ/wL808r9lWSibOITLAPF6x5SK3UuiVJtKzDD8HteIjGN2RbCagpmBGUdzUSqz2CXB24xr3uW7nO6k1u0pZJZrmX7YzjAg5HrjMKU61AtQhwa1mwR/tK6D2P9Hshq1t9YaBtILecrM6xiv1O+Kjv5bAKW8c5uxltPS3nDlScYH+BXxHjb1qun/J/Yzoe+68HPKHKxM3BwwP0goGNMaOD73tBtOQQIoAciQ/irFazd8v4IB/oeMGpqn1kcJ1c1jmcBWror+GPi+w2qX9dOS/PBgTR//mR3/LdE9FzcbEzZeLbm/DKKKLf7EovvOX9f8sgfzP0xDtgpi/D8dBi43imhHJ9y3/G4x3zqOe4LqAg7u05mFjxB0khw2b0q1YFtMXUih4lqD1RborqwsJ6DayVVmU89Qar6jSfI8aQVYPyatPWWrk10J9l450HyLcmzeIcCwoVQFTOeVUIn4zBF7AGyVsQHg3JTEJvg/0YP7n89/Pt6GHo7qda5nDespknMRIlYdVRhTmauzuLVl9uiUJpoQfvjCLuOOx9Tl2DHdTDcniLX5xR7pelGa8BR546cCFwj9nQuYev13WV2xb9xql92l21B/1vNHXYW7UGQ5htGLrn6E2HsSdTegm1R9zRq7842aE+k4bG+aryyA+mtvOXRnVyLxi23WA4DIrr7WaOYIQN7hiYzFCcxn6HeDJVZYUmuyg0ZAK4JVL5ibew8I7bc6ZhtLSMrVWUquuAMmFl5f/OElRSs/xhfEPeYSK2+ac5PpmYk20OqXzFrnGYqYusecG0TqpXe3YjufcA72n1g+F98x3ihDJtXLnjYw9l3REXe/QJARBWMVhcAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=811d92efc3acdb10635f36ec05013137"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Order Approval">4d1d92efc3acdb10635f36ec05013109</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>2167d174-1fd3-4a48-a776-9de6c98c686e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:52:32</sys_created_on>
+        <sys_id>aa42fe67c3601f10635f36ec05013161</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:52:32</sys_updated_on>
+        <ui_id>61c071d7-9706-423a-9173-e9b6d662b6ac</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VUXWvbMBT9K0HPxthxmrZ5GwmBQddAO/LSFSFL14lA/pgkp8lC/vuubdkxSelS6EuY3+6XdM7xuXrZEynIhIxABOF9OOZRGEXDIBjejcJ4HMXhUEQMICQeyVgK2KmB51pgvGGqrBL7/VQDsyBo6PNSa8js4YB1IU2h2G7p2jDD11IJrJPJy6tHCqbxRAuaTPYnpUshKRaDwtanFtMpRrsrqljkvEwRF5Vt8sFNzlxl8H2GFRyq4ISBR2BrIROAQBKmDHgkZZlgNtc7MrG6xASSFotM7bqOtcxsQzRlWyP/4M2joOpLAJlxJ0IXUidQk05mzLJnPJnbUnd65ZKDaTQRkLBS2Wk/1zQsCivzrBmxLFbtdK7KNHtsFCHdAb3/URoEAUXFs0Le0Eqe1/nbUwtyLrNaEkdR5ZypLmLWahmXtoKzJ6Cg1jhlRSGzFS10vpH1MEJJ/ZXCwE9U/oZ3GrnKfMYr3D6qyvw55md1esm0rEj8wGNw+OARszNTxYw5UkEN6e+yQtIQcxRorUItAa2dUA1zLQv7Da/agAN+8Jzp45uPHMbvj4bqnXk0/pYOg+FtFN7SAiw1axrQxkBn3l+49OcW4AJ47QL8rH/7+3DdDpzlHvqzg8em4Dbg5ss24O6aNsDRuPoV+Jfxg+GHT2vPSbXXTc/0xuJT/6sMgkiMzo1+Uv2c3y9A1fp9LkEJ8w7M1uyQIiwLtIF9YnhXHCxdsXv2v8z14Tiovyvy/n/z+r/+BUEFl9b0CAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=aa42fe67c3601f10635f36ec05013161"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=4d1d92efc3acdb10635f36ec05013109"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=4d1d92efc3acdb10635f36ec05013109^sys_idNOT INc11d92efc3acdb10635f36ec05013133,ee42fe67c3601f10635f36ec0501317e"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">4fec1eafc3acdb10635f36ec050131cf</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Order Approval">4d1d92efc3acdb10635f36ec05013109</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 14:19:52</sys_created_on>
+        <sys_id>c11d92efc3acdb10635f36ec05013133</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:52:33</sys_updated_on>
+        <ui_id>0f65b80a-6a47-477d-b7b2-fdd1ad698b5f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnWdDDkmPfDAcBCqQN0AS5tIGwIimbKCWqJGXHFfzvXephG42DNmiOvZmz3OXMaAduiWps3VjzoJbGiHVFFl+fPCIqh+HvllRQcrIgVFVMWKGqrAM8sgXZuMKyrrXacoYQE6aWsH98WaEbIZnmw/QaNM6wXJNF+1tJMGwsAijCOQ1pHKVxFATR1TTM0zgPIxYDhxgHSsi5xKurkdaH2w7xXuVr97XDjdWiWg/n22HK/QgqzRyrMPAIf7a8Ysh+UYA03CMlVAys0vsjojmwu0qegI2oLI4j7vKzET/xwShJ3MWCo0TK++LxmA2O9XBxDRaQSkNto4erdKME5aY3h/ECGmlX51h/4a52UvsWC7kcu5Vsyupz7wg5Dhg/ECKNQRK8dkod9UFHcb9Ruy8jyxtRda4MRakoyOMJLHqXN9bxaQmXvMRBWQl1jY5mbgFE14xcSn8t8eAXUu3wUbdtPlBH3Edjwb9B/LqDH0ELp+ITjsHmnmYORtCs20wchzZxcvCI2ZuVBGNOItHd7EfjKPaSB3FZ749roVrUdokvb/mg4+C9XPSzHW/bJC1gNp/BJE05m0ynlE2ueJxM8oDBNAzm8SyPfOgWHmRmLFh+OHxrgiBm8GpA3mvs29I1h6RIwiC5nK5peildF3L1xkhFf4iU+55/maggCP5H6p8jJUzWB2HQ1j3+jol6cvHp3zx6TYVBag8O+zj+w7jCHpdL0HNop/R3J+qEHX4BjBmh0asGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">de42be67c3601f10635f36ec050131c4</block>
+        <comment/>
+        <connected_to>0f65b80a-6a47-477d-b7b2-fdd1ad698b5f</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Order Approval">4d1d92efc3acdb10635f36ec05013109</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 15:52:32</sys_created_on>
+        <sys_id>ee42fe67c3601f10635f36ec0501317e</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:52:33</sys_updated_on>
+        <ui_id>2167d174-1fd3-4a48-a776-9de6c98c686e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnWdDDj9i3wEGAAmkDNEEubSCsSCpmS5EqSdlxBf97l5IsG6mLuqiPvZlD7u7MaAduiK5dVTv7qK+tFS+KLD4/B0Qoj+HvhghGFqSIoIjnNKZpMk2TKEquxnE+TfM4YSlwSEhAFJQcX1KtmHBCq6wFArIGWfsL/MmErSRsnw4IXQnJDO+nVmCwxnFDFs2bq3NZSMi5xKfLPY13dy3ye35uW3ncOiPUS3++67s87EFtmGcVRwHhr44rxpFPAdLygJSgGDhttgNiOLB7JQ/ASijXCS7h1YofODCZTPzDgqNE2rsxHLPeqQ4ubsABUqmpq81gnBaU284cxguopVseY92D+8pL7Uoc5HJfrWVdqo+dI2RocPRhaoskeOWVeuq9juJhpTef9ixvhWpd6S+lpiCHEzj0Lq+d59MQLnmJjbISqgodzSqj16ItRi5l+CLxEBZSb3Co38IQqCceorEQ3iJ+08JPYIRX8QHbYHFHMwcraNZuLLZDmzjZBcRu7VKCtQeR6G72vfYUO8m9uKzzx5dQIyp3jZPXvNexC84LQHxiwY52v2km0wJm8xmMplPORuMxZaMrnk5GecRgHEfzdJYnIapCX0Bm1oHju92XOopSzMBXTh0u3C8BulTbi6YwPpXC0/b8TfSSP0TPf/czkxdF0f/o/XP0hM26wPTa2uEXTN6zj083c/CaCovUHj32fv8P5S+2uFyCHkMbbb55UQds9xNljDqL6wYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=4d1d92efc3acdb10635f36ec05013109"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=4d1d92efc3acdb10635f36ec05013109"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_4d1d92efc3acdb10635f36ec05013109"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4d1d92efc3acdb10635f36ec05013109</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 14:19:52</sys_created_on>
+        <sys_id>491d92efc3acdb10635f36ec05013127</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 14:19:52</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4d1d92efc3acdb10635f36ec05013109</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 14:19:52</sys_created_on>
+        <sys_id>c11d92efc3acdb10635f36ec0501311c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 14:19:52</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_4d1d92efc3acdb10635f36ec05013109"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_4d1d92efc3acdb10635f36ec05013109"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>2df7da67c3acdb10635f36ec0501312a</sys_id>
+        <latest_snapshot>4d1d92efc3acdb10635f36ec05013109</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch7-09-17-2026_10-06-2026_0905.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=2df7da67c3acdb10635f36ec0501312a^sys_idNOT INa91d92efc3acdb10635f36ec0501317f"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"a91d92efc3acdb10635f36ec0501317f","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>2df7da67c3acdb10635f36ec0501312a</plan_id>
+        <snapshot>4d1d92efc3acdb10635f36ec05013109</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 14:19:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a91d92efc3acdb10635f36ec0501317f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 15:52:33</sys_updated_on>
+        <trigger display_value="">7242fe67c3601f10635f36ec050131d9</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=2df7da67c3acdb10635f36ec0501312a"/>
+</record_update>

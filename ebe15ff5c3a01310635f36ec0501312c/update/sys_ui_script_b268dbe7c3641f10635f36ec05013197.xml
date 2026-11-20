@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_script">
+    <sys_ui_script action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <description>Member 5: route customer platform pages to the ordering portal. Server business rules independently guard new order creation.</description>
+        <global>true</global>
+        <ignore_in_now_experience>false</ignore_in_now_experience>
+        <name>x_2027317_pet_sh_0.pet_shop_customer_por</name>
+        <script><![CDATA[(function(){if(typeof g_user==='undefined')return;var user=g_user.hasRoleExactly('x_2027317_pet_sh_0.Pet Shop users'),staff=g_user.hasRoleExactly('admin')||g_user.hasRoleExactly('x_2027317_pet_sh_0.Pet Shop clerks')||g_user.hasRoleExactly('x_2027317_pet_sh_0.Pet Shop managers');if(user&&!staff&&window.top.location.pathname.indexOf('/petshop')!==0&&window.top.location.pathname.indexOf('/sp')!==0){window.top.location.replace('/petshop');}})();]]></script>
+        <script_name>pet_shop_customer_portal_redirect</script_name>
+        <sys_class_name>sys_ui_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 18:39:07</sys_created_on>
+        <sys_id>b268dbe7c3641f10635f36ec05013197</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>x_2027317_pet_sh_0.pet_shop_customer_por</sys_name>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name>sys_ui_script_b268dbe7c3641f10635f36ec05013197</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 18:44:19</sys_updated_on>
+        <ui_type>0</ui_type>
+        <use_scoped_format>false</use_scoped_format>
+    </sys_ui_script>
+</record_update>
