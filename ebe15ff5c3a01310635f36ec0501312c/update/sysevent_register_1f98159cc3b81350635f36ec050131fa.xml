@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_register">
+    <sysevent_register action="INSERT_OR_UPDATE">
+        <caller_access/>
+        <derived_priority>100</derived_priority>
+        <description>Notify managers when an item has low stock and is the only remaining item in its category</description>
+        <event_name>x_2027317_pet_sh_0.low_stock</event_name>
+        <fired_by/>
+        <priority>100</priority>
+        <queue/>
+        <suffix>low_stock</suffix>
+        <sys_class_name>sysevent_register</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-22 17:18:02</sys_created_on>
+        <sys_id>1f98159cc3b81350635f36ec050131fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2027317_pet_sh_0.low_stock</sys_name>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name>sysevent_register_1f98159cc3b81350635f36ec050131fa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-22 17:18:02</sys_updated_on>
+        <table>x_2027317_pet_sh_0_pet_shop_items</table>
+    </sysevent_register>
+</record_update>
