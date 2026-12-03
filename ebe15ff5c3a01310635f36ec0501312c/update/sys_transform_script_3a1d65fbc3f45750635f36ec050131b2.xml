@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_transform_script">
+    <sys_transform_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <map display_value="Pet Shop - Inventory Excel to Items">7b9a6db7c3f45750635f36ec05013196</map>
+        <order>100</order>
+        <script><![CDATA[(function runTransformScript(source, map, log, target) {
+    var recordId = source.getValue('u_record_id') || '';
+    if (!/^[0-9a-f]{32}$/.test(recordId)) {
+        skipRow('Rejected: Record ID must contain 32 lowercase hexadecimal characters.');
+        return;
+    }
+
+    if (action === 'update') {
+        skipRow('Existing inventory Record ID skipped.');
+        return;
+    }
+
+    var validationError = validateInventory(source);
+    if (validationError) {
+        skipRow('Rejected: ' + validationError);
+        return;
+    }
+
+    target.setNewGuidValue(recordId);
+
+    function skipRow(reason) {
+        ignore = true;
+        status_message = reason;
+        source.setValue('sys_import_state_comment', reason);
+        log.info(reason);
+    }
+
+    function validateInventory(row) {
+        var name = row.getValue('u_name') || '';
+        if (!name.trim() || name.length > 50) {
+            return 'Name is required and must be at most 50 characters.';
+        }
+
+        var brand = row.getValue('u_brand') || '';
+        if (['pedigree', 'whiskas', 'purina', 'generic', 'royal_canin'].indexOf(brand) < 0) {
+            return 'Brand must be an inventory brand choice code.';
+        }
+
+        var category = row.getValue('u_category') || '';
+        if (['food', 'accessories', 'medicine', 'grooming', 'toys'].indexOf(category) < 0) {
+            return 'Category must be an inventory category choice code.';
+        }
+
+        var quantity = row.getValue('u_stock_quantity') || '';
+        if (!/^[0-9]{1,10}$/.test(quantity) || Number(quantity) > 2147483647) {
+            return 'Stock Quantity must be a whole number from 0 to 2147483647.';
+        }
+
+        var availability = row.getValue('u_availability') || '';
+        if (availability && ['available', 'out_of_stock', 'low_stock'].indexOf(availability) < 0) {
+            return 'Availability must be an inventory availability choice code.';
+        }
+
+        var expiry = row.getValue('u_expiry') || '';
+        if (expiry) {
+            var expiryDate = new Date(expiry + 'T00:00:00Z');
+            if (!/^\d{4}-\d{2}-\d{2}$/.test(expiry) ||
+                    isNaN(expiryDate.getTime()) || expiryDate.toISOString().slice(0, 10) !== expiry) {
+                return 'Expiry must be a valid calendar date in YYYY-MM-DD format.';
+            }
+        }
+
+        if ((row.getValue('u_short_description') || '').length > 100) {
+            return 'Short Description must be at most 100 characters.';
+        }
+
+        return '';
+    }
+})(source, map, log, target);]]></script>
+        <sys_class_name>sys_transform_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 15:44:40</sys_created_on>
+        <sys_id>3a1d65fbc3f45750635f36ec050131b2</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>onBefore</sys_name>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name>sys_transform_script_3a1d65fbc3f45750635f36ec050131b2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 15:47:56</sys_updated_on>
+        <when>onBefore</when>
+    </sys_transform_script>
+</record_update>

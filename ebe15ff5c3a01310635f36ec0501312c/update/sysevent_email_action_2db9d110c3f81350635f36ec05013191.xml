@@ -38,10 +38,9 @@
         <item_table/>
         <mandatory>false</mandatory>
         <message/>
-        <message_html><![CDATA[<p>Hello Managers,</p>
-<p>This is an alert that the item ${event.parm1} is the only item with remaining stock in its category and has 2 or fewer stocks remaining.</p>
-<p>Category: ${event.parm2}</p>
-<p>Please check the inventory and arrange restocking if necessary.</p>
+        <message_html><![CDATA[<p>The following item reached or fell below the configured minimum stock level.</p>
+<p><strong>Item:</strong> ${event.parm1}<br><strong>Category:</strong> ${category}</p>
+<p>Review the current stock and arrange restocking as needed.</p>
 <p>Pet Shop Needs Management</p>]]></message_html>
         <message_list/>
         <message_text/>
@@ -50,7 +49,7 @@
         <order>100</order>
         <push_message_only>false</push_message_only>
         <recipient_fields/>
-        <recipient_groups/>
+        <recipient_groups name="Pet Shop clerks">7ae2db79c3a01310635f36ec050131f5</recipient_groups>
         <recipient_users/>
         <reply_to/>
         <send_self>true</send_self>
@@ -64,7 +63,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>2db9d110c3f81350635f36ec05013191</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>Low Stock Notification</sys_name>
         <sys_overrides/>
         <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
@@ -72,10 +71,21 @@
         <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
         <sys_update_name>sysevent_email_action_2db9d110c3f81350635f36ec05013191</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-22 17:26:13</sys_updated_on>
+        <sys_updated_on>2026-12-03 15:21:25</sys_updated_on>
         <sys_version>2</sys_version>
         <template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
         <type>email</type>
         <weight>0</weight>
     </sysevent_email_action>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>2db9d110c3f81350635f36ec05013191</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 15:21:25</sys_created_on>
+        <sys_id>69d7e973c3f45750635f36ec05013167</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 15:21:25</sys_updated_on>
+        <table>sysevent_email_action</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
 </record_update>

@@ -38,11 +38,11 @@
         <item_table/>
         <mandatory>false</mandatory>
         <message/>
-        <message_html><![CDATA[<p>&lt;p&gt;Hello,&lt;/p&gt;</p>
-<p>&lt;p&gt;Good news! Your pet shop order has been completed.&lt;/p&gt;</p>
-<p>&lt;p&gt;&lt;strong&gt;Order Number:&lt;/strong&gt; ${number}&lt;/p&gt;<br>&lt;p&gt;&lt;strong&gt;Order Status:&lt;/strong&gt; Completed&lt;/p&gt;</p>
-<p>&lt;p&gt;Thank you for shopping with us!&lt;/p&gt;</p>
-<p>&lt;p&gt;Pet Shop Needs Management Team&lt;/p&gt;</p>]]></message_html>
+        <message_html><![CDATA[<p>Hello,</p>
+<p>Good news! Your pet shop order has been completed.</p>
+<p><strong>Order Number:</strong> ${number}<br><strong>Order Status:</strong> Completed</p>
+<p>Thank you for shopping with us!</p>
+<p>Pet Shop Needs Management Team</p>]]></message_html>
         <message_list/>
         <message_text/>
         <name>Order Completed Notification</name>
@@ -64,7 +64,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>7a431d14c3b81350635f36ec0501316d</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>Order Completed Notification</sys_name>
         <sys_overrides/>
         <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
@@ -72,10 +72,21 @@
         <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
         <sys_update_name>sysevent_email_action_7a431d14c3b81350635f36ec0501316d</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-22 16:55:59</sys_updated_on>
+        <sys_updated_on>2026-12-03 15:19:13</sys_updated_on>
         <sys_version>2</sys_version>
         <template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
         <type>email</type>
         <weight>0</weight>
     </sysevent_email_action>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>7a431d14c3b81350635f36ec0501316d</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 15:19:13</sys_created_on>
+        <sys_id>0157a933c3f45750635f36ec0501319b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 15:19:13</sys_updated_on>
+        <table>sysevent_email_action</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
 </record_update>
