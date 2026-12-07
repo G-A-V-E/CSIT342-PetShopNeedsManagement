@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="price" label="Price" language="en" table="x_2027317_pet_sh_0_pet_shop_items">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>price</element>
+            <help/>
+            <hint/>
+            <label>Price</label>
+            <language>en</language>
+            <name>x_2027317_pet_sh_0_pet_shop_items</name>
+            <plural>Prices</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 11:20:49</sys_created_on>
+            <sys_id>c427d989c3cd5f50635f36ec0501311e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Price</sys_name>
+            <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+            <sys_update_name>sys_documentation_x_2027317_pet_sh_0_pet_shop_items_price_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 11:20:49</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

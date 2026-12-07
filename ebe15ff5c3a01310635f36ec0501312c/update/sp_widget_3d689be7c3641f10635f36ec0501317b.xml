@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller = function() {
+  var c = this;
+
+  // #19 User cancellation: ask first, then tell the server to cancel
+  c.cancelOrder = function(o) {
+    if (!confirm('Cancel order ' + o.number + '?')) return;
+    c.data.action = 'cancel_order';
+    c.data.cancel_id = o.sys_id;
+    c.server.update().then(function() {
+      c.data.action = '';
+    });
+  };
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.pet-shop{max-width:1140px;margin:24px auto 48px;color:#203b36}.ps-hero{background:#e7f1ea;border-radius:18px;padding:52px 48px}.ps-kicker{font-size:12px;font-weight:700;letter-spacing:2px;color:#326b55}.ps-hero h1{font-size:46px;font-weight:700;margin:18px 0}.ps-hero p{font-size:19px;color:#49645b;max-width:590px;line-height:1.6}.ps-hero .btn{background:#286348;border-color:#286348;margin-top:16px;padding:14px 24px}.ps-details{margin-top:22px;color:#526e62;font-size:13px}.ps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:26px 0}.ps-card{padding:25px;background:white;border:1px solid #dee7e1;border-radius:12px}.ps-step{font-size:13px;color:#40765e;font-weight:700}.ps-card h2{font-size:20px;font-weight:600}.ps-card p{color:#60756c;line-height:1.6}.ps-history{background:#fff;padding:30px;border:1px solid #dee7e1;border-radius:12px}.ps-history h2{font-size:25px;font-weight:600}.ps-empty{background:#f5f8f5;padding:22px;border-radius:8px;color:#61756b;margin-top:20px}.alert{margin-top:20px}@media(max-width:700px){.ps-grid{grid-template-columns:1fr}.ps-hero{padding:30px 24px}.ps-hero h1{font-size:34px}}</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description>Member 5: catalog ordering entry and own orders only.</description>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>pet_shop_ordering_home</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {  }]]></link>
+        <name>Pet Shop - Ordering Home</name>
+        <option_schema/>
+        <public>false</public>
+        <roles>x_2027317_pet_sh_0.Pet Shop users</roles>
+        <script><![CDATA[(function() {
+  data.catalogItem = 'a258d7e7c3641f10635f36ec05013139';
+  data.submitted = $sp.getParameter('order_submitted') === 'true';
+  data.orders = [];
+  data.inventoryReady = false;
+  if (!gs.hasRole('x_2027317_pet_sh_0.Pet Shop users')) return;
+
+  // #19 User cancellation (Member 6): only the owner, only while Pending Approval
+  if (input && input.action === 'cancel_order') {
+    var c = new GlideRecord('x_2027317_pet_sh_0_order');
+    if (c.get(input.cancel_id) &&
+        c.getValue('state') == '-5' &&
+        c.getValue('order_for') == gs.getUserID()) {
+      c.state = 7; // Cancelled
+      c.update();
+
+      // remove waiting approvals so managers can't approve it anymore
+      var a = new GlideRecord('sysapproval_approver');
+      a.addQuery('document_id', c.getUniqueValue());
+      a.addQuery('state', 'requested');
+      a.query();
+      while (a.next()) {
+        a.state = 'not_required';
+        a.update();
+      }
+      data.cancelled = c.getValue('number');
+    }
+  }
+
+  var i = new GlideRecordSecure('x_2027317_pet_sh_0_pet_shop_items');
+  i.addQuery('stocks', '>', 0);
+  i.setLimit(1);
+  i.query();
+  data.inventoryReady = i.hasNext() && i.isValidField('price');
+
+  var o = new GlideRecordSecure('x_2027317_pet_sh_0_order');
+  o.addQuery('order_for', gs.getUserID());
+  o.orderByDesc('sys_created_on');
+  o.setLimit(20);
+  o.query();
+  while (o.next()) {
+    data.orders.push({
+      sys_id: o.getUniqueValue(),
+      number: o.getDisplayValue('number'),
+      description: o.getDisplayValue('short_description'),
+      state: o.getDisplayValue('state'),
+      total: o.getDisplayValue('total_amount'),
+      canCancel: o.getValue('state') == '-5'
+    });
+  }
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 18:39:04</sys_created_on>
+        <sys_id>3d689be7c3641f10635f36ec0501317b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Pet Shop - Ordering Home</sys_name>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name>sp_widget_3d689be7c3641f10635f36ec0501317b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-06 16:27:01</sys_updated_on>
+        <template><![CDATA[<section class="pet-shop"><div class="ps-hero"><div class="ps-kicker">PET SHOP NEEDS MANAGEMENT</div><h1>Good care starts here.</h1><p>Choose their essentials. Pick a brand. Place one simple order.</p><a class="btn btn-primary btn-lg" ng-href="?id=sc_cat_item&sys_id={{data.catalogItem}}">Place an order <span aria-hidden="true">&rarr;</span></a><div class="ps-details">Multiple items per order &middot; Brand selection &middot; Secure sign-in</div></div><div class="alert alert-success" ng-if="data.submitted">Your order was submitted. You can follow it below.</div><div class="alert alert-info" ng-if="!data.inventoryReady"><strong>The shelves are being prepared.</strong> The team is adding available products and prices. You can explore the order form now.</div><div class="ps-grid"><div class="ps-card"><span class="ps-step">01</span><h2>Choose your supplies</h2><p>Open the catalog and add an order item for every supply you need.</p></div><div class="ps-card"><span class="ps-step">02</span><h2>Pick brands &amp; quantities</h2><p>Select a brand, choose an available product, and set its quantity.</p></div><div class="ps-card"><span class="ps-step">03</span><h2>Leave the rest to us</h2><p>Your order goes to the Pet Shop team for processing.</p></div></div><div class="alert alert-warning" ng-if="data.cancelled">Order {{data.cancelled}} was cancelled.</div><div class="ps-history"><h2>My orders</h2><p>Your open orders and past transactions, all in one place.</p><p ng-if="!data.orders.length" class="ps-empty">No orders yet. Your first order will appear here.</p><div class="table-responsive" ng-if="data.orders.length"><table class="table"><thead><tr><th>Order</th><th>Details</th><th>Status</th><th>Total</th><th></th></tr></thead><tbody><tr ng-repeat="o in data.orders"><td>{{o.number}}</td><td>{{o.description}}</td><td>{{o.state}}</td><td>{{o.total}}</td><td><button type="button" class="btn btn-default btn-sm" ng-if="o.canCancel" ng-click="c.cancelOrder(o)">Cancel order</button></td></tr></tbody></table></div></div></section>]]></template>
+    </sp_widget>
+</record_update>
