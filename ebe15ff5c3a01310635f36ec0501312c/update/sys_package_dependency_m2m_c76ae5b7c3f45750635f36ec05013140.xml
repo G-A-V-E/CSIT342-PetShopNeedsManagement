@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="System Import Sets" source="com.glide.system_import_set">436c6745f033031001ffe61a9d6c486a</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 15:32:43</sys_created_on>
+        <sys_id>c76ae5b7c3f45750635f36ec05013140</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 15:32:43</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

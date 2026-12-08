@@ -38,7 +38,7 @@
         <name>x_2027317_pet_sh_0_order</name>
         <next_element/>
         <primary>false</primary>
-        <read_only>false</read_only>
+        <read_only>true</read_only>
         <read_only_option>strict_read_only</read_only_option>
         <read_roles/>
         <reference/>

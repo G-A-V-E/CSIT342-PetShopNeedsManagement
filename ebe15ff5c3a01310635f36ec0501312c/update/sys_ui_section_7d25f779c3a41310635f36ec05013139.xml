@@ -43,60 +43,116 @@
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>.split</element>
+            <element>brand</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-15 10:29:20</sys_created_on>
-            <sys_id>df5877fdc3a41310635f36ec05013163</sys_id>
+            <sys_created_on>2026-12-08 12:06:35</sys_created_on>
+            <sys_id>9c3b62d1c3451390635f36ec0501313a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_2027317_pet_sh_0_pet_shop_items" sys_domain="global" view="Default view">7d25f779c3a41310635f36ec05013139</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-15 10:29:20</sys_updated_on>
+            <sys_updated_on>2026-12-08 12:06:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>short_description</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 12:06:35</sys_created_on>
+            <sys_id>583b62d1c3451390635f36ec0501313c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2027317_pet_sh_0_pet_shop_items" sys_domain="global" view="Default view">7d25f779c3a41310635f36ec05013139</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 12:06:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-15 10:29:20</sys_created_on>
+            <sys_id>df5877fdc3a41310635f36ec05013163</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2027317_pet_sh_0_pet_shop_items" sys_domain="global" view="Default view">7d25f779c3a41310635f36ec05013139</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 12:06:35</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>stocks</element>
-            <position>4</position>
+            <position>6</position>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-11-15 10:29:20</sys_created_on>
             <sys_id>9b5877fdc3a41310635f36ec05013164</sys_id>
-            <sys_mod_count>0</sys_mod_count>
+            <sys_mod_count>1</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_2027317_pet_sh_0_pet_shop_items" sys_domain="global" view="Default view">7d25f779c3a41310635f36ec05013139</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-15 10:29:20</sys_updated_on>
+            <sys_updated_on>2026-12-08 12:06:35</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>expiry</element>
-            <position>5</position>
+            <position>7</position>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-11-15 10:29:20</sys_created_on>
             <sys_id>575877fdc3a41310635f36ec05013165</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2027317_pet_sh_0_pet_shop_items" sys_domain="global" view="Default view">7d25f779c3a41310635f36ec05013139</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 12:06:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>availability</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 12:06:35</sys_created_on>
+            <sys_id>943b62d1c3451390635f36ec05013142</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_2027317_pet_sh_0_pet_shop_items" sys_domain="global" view="Default view">7d25f779c3a41310635f36ec05013139</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-15 10:29:20</sys_updated_on>
+            <sys_updated_on>2026-12-08 12:06:35</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>price</element>
-            <position>6</position>
+            <position>9</position>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-07 11:20:49</sys_created_on>
             <sys_id>44279989c3cd5f50635f36ec050131c0</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2027317_pet_sh_0_pet_shop_items" sys_domain="global" view="Default view">7d25f779c3a41310635f36ec05013139</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 12:06:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 12:06:35</sys_created_on>
+            <sys_id>983b62d1c3451390635f36ec05013144</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_2027317_pet_sh_0_pet_shop_items" sys_domain="global" view="Default view">7d25f779c3a41310635f36ec05013139</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-07 11:20:49</sys_updated_on>
+            <sys_updated_on>2026-12-08 12:06:35</sys_updated_on>
             <sys_user/>
-            <type/>
+            <type>.end_split</type>
         </sys_ui_element>
         <sys_ui_section action="INSERT_OR_UPDATE">
             <caption/>
