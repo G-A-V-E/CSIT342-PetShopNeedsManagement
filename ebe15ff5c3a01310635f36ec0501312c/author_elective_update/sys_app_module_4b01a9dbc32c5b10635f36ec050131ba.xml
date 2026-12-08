@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="Pet Shop Clerks">4a4d5557c32c5b10635f36ec050131bb</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <karuna_route/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>All Orders</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_2027317_pet_sh_0_order</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_2027317_pet_sh_0.Pet Shop clerks</roles>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-19 15:20:23</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4b01a9dbc32c5b10635f36ec050131ba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>All Orders</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name>sys_app_module_4b01a9dbc32c5b10635f36ec050131ba</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-19 15:20:23</sys_updated_on>
+        <timeline_page/>
+        <title>All Orders</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</application>
+        <file_path/>
+        <instance_id>f4a07ee33b9c4f50baf6048aa4e45ac3</instance_id>
+        <instance_name>dev388888</instance_name>
+        <name>sys_app_module_4b01a9dbc32c5b10635f36ec050131ba</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Pet Shop Clerks">4a4d5557c32c5b10635f36ec050131bb</application><assessment/><device_type/><filter/><hint/><homepage/><image/><karuna_route/><link_type>LIST</link_type><map_page/><mobile_title>All Orders</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_2027317_pet_sh_0_order</name><order/><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles>x_2027317_pet_sh_0.Pet Shop clerks</roles><route/><screen/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-19 15:20:23</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>4b01a9dbc32c5b10635f36ec050131ba</sys_id><sys_mod_count>0</sys_mod_count><sys_name>All Orders</sys_name><sys_overrides/><sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package><sys_policy/><sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope><sys_update_name>sys_app_module_4b01a9dbc32c5b10635f36ec050131ba</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-19 15:20:23</sys_updated_on><timeline_page/><title>All Orders</title><uncancelable>false</uncancelable><ux_list/><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-585724364</payload_hash>
+        <record_name>All Orders</record_name>
+        <reverted_from/>
+        <source>23e19ff5c3a01310635f36ec05013148</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-19 15:20:23</sys_created_on>
+        <sys_id>f151251fc32c5b10635f36ec05013141</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a1f46505f50000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-19 15:20:23</sys_updated_on>
+        <type>Module</type>
+        <update_guid>b151251f752c5b1028ae3d935e93fa40</update_guid>
+        <update_guid_history>b151251f752c5b1028ae3d935e93fa40:-585724364</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="All Orders">a9bae51fc36c5b10635f36ec050131ce</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-19 16:01:20</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>38fd8a1825ae4c19910465cfe44a31a9</sys_id>
+        <sys_metadata>4b01a9dbc32c5b10635f36ec050131ba</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>All Orders</sys_name>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_scope_delete display_value="">0ab1718408844d948596dcee7db06749</sys_scope_delete>
+        <sys_update_name>sys_app_module_4b01a9dbc32c5b10635f36ec050131ba</sys_update_name>
+        <sys_update_version display_value="sys_app_module_4b01a9dbc32c5b10635f36ec050131ba">f151251fc32c5b10635f36ec05013141</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-19 16:01:20</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

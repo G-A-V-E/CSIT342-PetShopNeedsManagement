@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="DELETE">
+        <active>true</active>
+        <category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category>
+        <description/>
+        <device_type>browser</device_type>
+        <hint/>
+        <name/>
+        <order>100</order>
+        <roles>x_2027317_pet_sh_0.Pet Shop clerks</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-19 15:09:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4a4d5557c32c5b10635f36ec050131bb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Pet Shop Clerks</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name>sys_app_application_4a4d5557c32c5b10635f36ec050131bb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-19 15:09:48</sys_updated_on>
+        <title>Pet Shop Clerks</title>
+        <view_name/>
+    </sys_app_application>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</application>
+        <file_path/>
+        <instance_id>f4a07ee33b9c4f50baf6048aa4e45ac3</instance_id>
+        <instance_name>dev388888</instance_name>
+        <name>sys_app_application_4a4d5557c32c5b10635f36ec050131bb</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application"><sys_app_application action="INSERT_OR_UPDATE"><active>true</active><category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category><description/><device_type>browser</device_type><hint/><name/><order>100</order><roles>x_2027317_pet_sh_0.Pet Shop clerks</roles><sys_class_name>sys_app_application</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-19 15:09:48</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>4a4d5557c32c5b10635f36ec050131bb</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Pet Shop Clerks</sys_name><sys_overrides/><sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package><sys_policy/><sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope><sys_update_name>sys_app_application_4a4d5557c32c5b10635f36ec050131bb</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-19 15:09:48</sys_updated_on><title>Pet Shop Clerks</title><view_name/></sys_app_application></record_update>]]></payload>
+        <payload_hash>-1176296515</payload_hash>
+        <record_name>Pet Shop Clerks</record_name>
+        <reverted_from/>
+        <source>23e19ff5c3a01310635f36ec05013148</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-19 15:09:48</sys_created_on>
+        <sys_id>3eee111bc32c5b10635f36ec05013192</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a1f45b54fa0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-19 15:09:48</sys_updated_on>
+        <type>Application Menu</type>
+        <update_guid>faee111bfa2c5b10ed6a5251c4eb3391</update_guid>
+        <update_guid_history>faee111bfa2c5b10ed6a5251c4eb3391:-1176296515</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Pet Shop Clerks">ccca291fc36c5b10635f36ec05013144</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-19 16:01:30</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_application">sys_app_application</sys_db_object>
+        <sys_id>7d3161c3a4974070928c9df96d26e6c4</sys_id>
+        <sys_metadata>4a4d5557c32c5b10635f36ec050131bb</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Pet Shop Clerks</sys_name>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_scope_delete display_value="">0ab1718408844d948596dcee7db06749</sys_scope_delete>
+        <sys_update_name>sys_app_application_4a4d5557c32c5b10635f36ec050131bb</sys_update_name>
+        <sys_update_version display_value="sys_app_application_4a4d5557c32c5b10635f36ec050131bb">3eee111bc32c5b10635f36ec05013192</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-19 16:01:30</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

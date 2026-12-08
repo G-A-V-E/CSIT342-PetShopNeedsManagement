@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6b53aed1c3051390635f36ec0501315c" extends="task" label="Order Change Request" max_length="40" name="x_2027317_pet_sh_0_order_change" type="collection">
+        <element choice="1" label="Request type" max_length="40" name="request_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Update order" sequence="1" value="update"/>
+                <element inactive_on_update="false" label="Cancel order" sequence="2" value="cancel"/>
+            </choice>
+        </element>
+        <element label="Order" mandatory="true" max_length="32" name="pet_order" reference="x_2027317_pet_sh_0_order" type="reference"/>
+        <element label="Requested changes" max_length="8000" name="request_payload" type="string"/>
+        <element label="Original order state" max_length="40" name="original_state" type="string"/>
+    </element>
+</database>

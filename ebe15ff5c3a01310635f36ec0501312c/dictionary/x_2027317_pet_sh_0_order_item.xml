@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="3343be0bc3681b10635f36ec050131a9" label="Order Item" max_length="40" name="x_2027317_pet_sh_0_order_item" type="collection">
+        <element label="Item" max_length="32" name="item" reference="x_2027317_pet_sh_0_pet_shop_items" type="reference"/>
+        <element default="1" label="Quantity" max_length="40" name="quantity" type="integer"/>
+        <element label="Unit Price" max_length="20" name="unit_price" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element label="Subtotal" max_length="20" name="subtotal" read_only="true" read_only_option="strict_read_only" type="currency"/>
+        <element label="Order" max_length="32" name="order" reference="x_2027317_pet_sh_0_order" type="reference"/>
+        <element choice="3" label="Brand" max_length="40" name="brand" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pedigree" sequence="10" value="pedigree"/>
+                <element inactive_on_update="false" label="Royal Canin" sequence="20" value="royal_canin"/>
+                <element inactive_on_update="false" label="Whiskas" sequence="50" value="whiskas"/>
+                <element inactive_on_update="false" label="Purina" sequence="30" value="purina"/>
+                <element inactive_on_update="false" label="Generic" sequence="40" value="generic"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="item"/>
+        </index>
+        <index name="index2">
+            <element name="order"/>
+        </index>
+    </element>
+</database>

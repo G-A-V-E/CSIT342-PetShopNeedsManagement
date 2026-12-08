@@ -25,19 +25,27 @@
         <run_time>1970-01-01 01:00:00</run_time>
         <run_type>daily</run_type>
         <run_weekinmonth>1</run_weekinmonth>
-        <script><![CDATA[(function(){var date=new GlideDateTime();date.addDaysUTC(3);var item=new GlideRecord('x_2027317_pet_sh_0_pet_shop_items');item.addQuery('expiry',date.getValue().substring(0,10));item.addQuery('stocks','>',0);item.query();while(item.next())gs.eventQueue('x_2027317_pet_sh_0.inventory.expiring',item,item.getValue('name'),item.getValue('expiry'));})();]]></script>
+        <script><![CDATA[(function() {
+    var date = new GlideDateTime();
+    date.addDaysUTC(3);
+    var item = new GlideRecord('x_2027317_pet_sh_0_pet_shop_items');
+    item.addQuery('expiry', date.getValue().substring(0, 10));
+    item.addQuery('stocks', '>', 0);
+    item.query();
+    while (item.next()) gs.eventQueue('x_2027317_pet_sh_0.inventory.expiring', item, item.getValue('name'), item.getValue('expiry'));
+})();]]></script>
         <sys_class_name>sysauto_script</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-03 15:16:27</sys_created_on>
         <sys_id>9c9665bfc3b45750635f36ec050131ab</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name>Pet Shop - Daily Expiry Reminder</sys_name>
         <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
         <sys_policy/>
         <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
         <sys_update_name>sysauto_script_9c9665bfc3b45750635f36ec050131ab</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-08 11:41:27</sys_updated_on>
+        <sys_updated_on>2026-12-08 16:54:58</sys_updated_on>
         <time_zone>GMT</time_zone>
         <upgrade_safe>false</upgrade_safe>
     </sysauto_script>

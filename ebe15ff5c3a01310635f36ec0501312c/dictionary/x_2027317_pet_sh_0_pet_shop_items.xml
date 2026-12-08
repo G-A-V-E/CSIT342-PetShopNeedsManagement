@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="4d25b779c3a41310635f36ec05013190" label="Pet Shop Items" max_length="40" name="x_2027317_pet_sh_0_pet_shop_items" type="collection">
+        <element label="Image" max_length="40" name="image" type="user_image"/>
+        <element label="Expiry" mandatory="true" max_length="40" name="expiry" type="glide_date"/>
+        <element label="Availability" max_length="40" name="availability" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Low Stock" sequence="2" value="low_stock"/>
+                <element inactive_on_update="false" label="Out of Stock" sequence="1" value="out_of_stock"/>
+                <element inactive_on_update="false" label="Available" sequence="0" value="available"/>
+            </choice>
+        </element>
+        <element label="Brand" mandatory="true" max_length="255" name="brand" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pedigree" sequence="0" value="pedigree"/>
+                <element inactive_on_update="false" label="Royal Canin" sequence="4" value="royal_canin"/>
+                <element inactive_on_update="false" label="Purina" sequence="2" value="purina"/>
+                <element inactive_on_update="false" label="Generic" sequence="3" value="generic"/>
+                <element inactive_on_update="false" label="Whiskas" sequence="1" value="whiskas"/>
+            </choice>
+        </element>
+        <element label="Price" mandatory="true" max_length="20" name="price" type="decimal"/>
+        <element label="Name" mandatory="true" max_length="50" name="name" type="string"/>
+        <element label="Short Description" max_length="100" name="short_description" type="string"/>
+        <element label="Stocks" mandatory="true" max_length="40" name="stocks" type="integer"/>
+        <element choice="1" label="Category" mandatory="true" max_length="255" name="category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Toys" sequence="4" value="toys"/>
+                <element inactive_on_update="false" label="Medicine" sequence="2" value="medicine"/>
+                <element inactive_on_update="false" label="Food" sequence="0" value="food"/>
+                <element inactive_on_update="false" label="Grooming" sequence="3" value="grooming"/>
+                <element inactive_on_update="false" label="Accessories" sequence="1" value="accessories"/>
+            </choice>
+        </element>
+    </element>
+</database>

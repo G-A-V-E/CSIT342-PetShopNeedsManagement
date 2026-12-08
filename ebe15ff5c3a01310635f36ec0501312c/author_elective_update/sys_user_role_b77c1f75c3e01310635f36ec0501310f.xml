@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="DELETE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Basic role for Pet Shop customers</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id/>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_2027317_pet_sh_0.pet_shop_user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>pet_shop_user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-15 08:30:00</sys_created_on>
+        <sys_id>b77c1f75c3e01310635f36ec0501310f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2027317_pet_sh_0.pet_shop_user</sys_name>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name>sys_user_role_b77c1f75c3e01310635f36ec0501310f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-15 08:30:00</sys_updated_on>
+    </sys_user_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</application>
+        <file_path/>
+        <instance_id>f4a07ee33b9c4f50baf6048aa4e45ac3</instance_id>
+        <instance_name>dev388888</instance_name>
+        <name>sys_user_role_b77c1f75c3e01310635f36ec0501310f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role"><sys_user_role action="INSERT_OR_UPDATE"><assignable_by/><can_delegate>true</can_delegate><description>Basic role for Pet Shop customers</description><elevated_privilege>false</elevated_privilege><federated_id/><grantable>true</grantable><includes_roles/><name>x_2027317_pet_sh_0.pet_shop_user</name><scoped_admin>false</scoped_admin><suffix>pet_shop_user</suffix><sys_class_name>sys_user_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-15 08:30:00</sys_created_on><sys_id>b77c1f75c3e01310635f36ec0501310f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2027317_pet_sh_0.pet_shop_user</sys_name><sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package><sys_policy/><sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope><sys_update_name>sys_user_role_b77c1f75c3e01310635f36ec0501310f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-15 08:30:00</sys_updated_on></sys_user_role></record_update>]]></payload>
+        <payload_hash>1429396706</payload_hash>
+        <record_name>x_2027317_pet_sh_0.pet_shop_user</record_name>
+        <reverted_from/>
+        <source>23e19ff5c3a01310635f36ec05013148</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-15 08:30:01</sys_created_on>
+        <sys_id>ab0d93fdc3e01310635f36ec050131ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a1de53df420000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-15 08:30:01</sys_updated_on>
+        <type>Role</type>
+        <update_guid>6b0d93fdabe0131079e04b7bdda013ed</update_guid>
+        <update_guid_history>6b0d93fdabe0131079e04b7bdda013ed:1429396706</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_2027317_pet_sh_0.pet_shop_user">769edf71c3241310635f36ec050131eb</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-15 08:36:48</sys_created_on>
+        <sys_db_object display_value="" name="sys_user_role">sys_user_role</sys_db_object>
+        <sys_id>6eadae76437245128f4849395c20c609</sys_id>
+        <sys_metadata>b77c1f75c3e01310635f36ec0501310f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2027317_pet_sh_0.pet_shop_user</sys_name>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_scope_delete display_value="">0ab1718408844d948596dcee7db06749</sys_scope_delete>
+        <sys_update_name>sys_user_role_b77c1f75c3e01310635f36ec0501310f</sys_update_name>
+        <sys_update_version display_value="sys_user_role_b77c1f75c3e01310635f36ec0501310f">ab0d93fdc3e01310635f36ec050131ee</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-15 08:36:48</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
