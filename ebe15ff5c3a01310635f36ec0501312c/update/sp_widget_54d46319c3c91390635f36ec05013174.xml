@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function(){};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.pet-welcome{color:#263f34;max-width:1180px;margin:8px auto 36px;font-family:inherit}.pet-welcome a{color:#28583f}.pet-welcome a:focus-visible{outline:3px solid #b77b2f;outline-offset:5px}.pw-hero{background:#f1f1e7;border-radius:26px;display:grid;grid-template-columns:1.3fr 1fr;overflow:hidden;min-height:425px}.pw-hero-copy{padding:36px 0 36px 40px;position:relative;z-index:1}.pw-greeting{font-size:14px;margin:0 0 27px;color:#44634e}.pw-greeting span{color:#bb8545;padding-left:5px}.pw-eyebrow{font-size:10px;letter-spacing:2px;font-weight:700;margin:0 0 12px;color:#607361}.pw-hero h1{font-size:54px;line-height:1.04;letter-spacing:-1.8px;font-weight:700;margin:0 0 21px;color:#244d39}.pw-hero h1 em{font-style:normal;color:#6e8666}.pw-intro{max-width:415px;font-size:15px;line-height:1.7;color:#586b5d;margin-bottom:25px}.pw-hero-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.pw-button{display:inline-flex;align-items:center;justify-content:center;gap:20px;border-radius:7px;padding:14px 20px;font-size:14px;font-weight:600}.pet-welcome .pw-primary{background:#28543e;color:white}.pet-welcome .pw-primary:hover{background:#193c2a;text-decoration:none}.pw-text-link{font-size:13px;font-weight:600;white-space:nowrap}.pw-reassurance{font-size:11px;color:#6b786b;margin:24px 0 0}.pw-reassurance span{padding:0 5px}.pw-art{position:relative;display:flex;align-items:center;justify-content:center;isolation:isolate}.pw-orbit{position:absolute;border-radius:50%;z-index:-1}.pw-orbit-one{width:320px;height:320px;background:#dce5cd;left:20px;top:55px}.pw-orbit-two{width:270px;height:270px;border:1px solid #c2cfb1;left:55px;top:25px}.pw-paw{width:200px;height:200px;fill:#537655;transform:rotate(12deg);margin-right:15px;margin-bottom:7px}.pw-art-note{position:absolute;background:#fffdf6;padding:14px 20px;border-radius:8px;font-size:13px;line-height:1.5;right:25px;bottom:44px;transform:rotate(-6deg);box-shadow:0 6px 14px rgba(34,58,48,0.06)}.pw-art-note strong{font-size:19px;font-weight:600}.pw-art-star{position:absolute;color:#b88647}.pw-star-one{font-size:30px;right:35px;top:45px}.pw-star-two{font-size:36px;left:15px;bottom:52px}.pw-shortcuts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:18px 0 42px}.pw-shortcut{display:flex;align-items:center;gap:13px;padding:19px 16px;border:1px solid #e0e7df;border-radius:12px;background:#fff;min-height:90px}.pw-shortcut:hover{background:#f3f6ee;text-decoration:none}.pw-shortcut-shop{background:#e8eee1;border-color:#e8eee1}.pw-shortcut strong{display:block;font-size:14px;font-weight:600}.pw-shortcut small{display:block;font-size:11px;color:#6a786d;margin-top:5px;line-height:1.4}.pw-shortcut-icon,.pw-shortcut-number{font-size:29px;font-weight:500;min-width:31px;text-align:center;color:#56734e}.pw-shortcut-icon{font-size:32px}.pw-arrow{margin-left:auto;font-size:18px;color:#65815c}.pw-section{margin:0 0 40px}.pw-section-heading{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:20px}.pw-section-heading h2{font-size:25px;letter-spacing:-.5px;font-weight:600;margin:0}.pw-section-heading .pw-eyebrow{font-size:9px;letter-spacing:1.5px;margin-bottom:8px}.pw-products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.pw-product{background:#fff;border:1px solid #e2e8e1;border-radius:14px;overflow:hidden}.pw-product-image{height:165px;background:#edf0e5;display:flex;align-items:center;justify-content:center;position:relative}.pw-product:nth-child(2) .pw-product-image{background:#eee9df}.pw-product:nth-child(3) .pw-product-image{background:#e4ece6}.pw-product-image img{height:135px;width:85%;object-fit:contain;mix-blend-mode:multiply}.pw-product-image&gt;span:not(.pw-category){font-size:64px;opacity:.6;transform:rotate(-15deg)}.pw-category{position:absolute;left:13px;top:13px;background:rgba(255,255,255,0.72);border-radius:20px;padding:4px 9px;font-size:10px;text-transform:capitalize;color:#62715e}.pw-product-copy{padding:18px 17px}.pw-product-copy h3{font-size:18px;font-weight:600;margin:0 0 7px}.pw-brands{font-size:11px;color:#6b796c;min-height:17px;margin:0 0 18px}.pw-product-bottom{display:flex;align-items:center;justify-content:space-between;gap:7px}.pw-product-bottom p{font-size:11px;color:#6a7769;margin:0}.pw-product-bottom strong{font-size:17px;color:#2a4d39;display:block;margin-top:3px}.pw-product-bottom a{font-size:11px;font-weight:600}.pw-orders{background:#fff;border:1px solid #e1e7df;border-radius:15px;padding:25px 26px;margin-bottom:32px}.pw-order-row{display:grid;grid-template-columns:1fr 1fr auto;align-items:center;gap:15px;padding:18px 0;border-top:1px solid #edf0eb;font-size:14px}.pw-order-row strong{font-weight:600}.pw-order-total{font-size:16px}.pw-status{width:fit-content;border-radius:20px;padding:5px 11px;font-size:11px;background:#edf2e9;color:#4f6d48}.pw-status-pending{background:#f5edd8;color:#7c622c}.pw-status-ready{background:#dceee2;color:#2e6749}.pw-order-help{font-size:11px;color:#6c796e;margin:8px 0 0}.pw-empty{text-align:center;color:#687a6b;padding:20px}.pw-empty&gt;span{font-size:32px;color:#7a9272}.pw-empty p{margin:6px 0 12px}.pw-empty a{font-size:13px}.pw-how{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding:0 10px 30px;border-bottom:1px solid #dde5da}.pw-how&gt;div{position:relative;padding-left:38px}.pw-how span{position:absolute;left:0;top:0;font-size:12px;color:#9c7d50}.pw-how h3{font-size:14px;font-weight:600;margin:0 0 8px}.pw-how p{font-size:12px;line-height:1.6;color:#71806f;margin:0}.pw-staff{display:flex;flex-wrap:wrap;gap:16px;padding:20px 0;font-size:12px;border-bottom:1px solid #dde5da}.pw-staff strong{margin-right:8px}.pw-footer{display:flex;justify-content:space-between;font-size:11px;color:#879080;padding:22px 0}.pw-footer span:first-child{font-weight:600;color:#526c50}@media(max-width:850px){.pw-hero-copy{padding-left:28px}.pw-hero h1{font-size:46px}.pw-orbit-one{left:0;width:260px;height:260px;top:80px}.pw-orbit-two{left:30px;width:225px;height:225px;top:55px}.pw-paw{width:165px}.pw-art-note{right:12px;bottom:55px}.pw-shortcut{padding:15px 12px;gap:9px}.pw-shortcut small{font-size:10px}.pw-shortcut-number{font-size:25px}.pw-product-bottom{align-items:flex-start;flex-direction:column;gap:10px}}@media(max-width:640px){.pet-welcome{margin-top:0}.pw-hero{grid-template-columns:1fr;border-radius:18px}.pw-hero-copy{padding:27px 25px 30px}.pw-greeting{margin-bottom:23px}.pw-hero h1{font-size:43px}.pw-intro{font-size:14px}.pw-art{display:none}.pw-shortcuts{grid-template-columns:1fr;gap:8px;margin:12px 0 30px}.pw-shortcut{min-height:77px;padding:17px}.pw-shortcut small{font-size:11px}.pw-shortcut-number{font-size:29px}.pw-section-heading{align-items:flex-start}.pw-section-heading h2{font-size:22px}.pw-section-heading&gt;.pw-text-link{font-size:11px;padding-top:3px}.pw-products{grid-template-columns:1fr;gap:13px}.pw-product{display:grid;grid-template-columns:110px 1fr}.pw-product-image{height:auto;min-height:145px}.pw-product-image img{width:90%;height:100px}.pw-product-image&gt;span:not(.pw-category){font-size:40px}.pw-category{font-size:8px;left:8px;top:8px;padding:3px 6px}.pw-product-copy{padding:18px 14px}.pw-product-bottom{flex-direction:row;align-items:center}.pw-brands{margin-bottom:13px}.pw-orders{padding:22px 17px}.pw-order-row{grid-template-columns:1fr auto;gap:10px;font-size:13px}.pw-status{grid-row:2;grid-column:1/3}.pw-order-total{grid-column:2;grid-row:1;font-size:15px}.pw-how{grid-template-columns:1fr;gap:21px;padding:0 4px 24px}.pw-footer{gap:10px;font-size:10px}.pw-staff{gap:13px}}&#13;
+&#13;
+</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>pet-shop-customer-welcome</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {  }]]></link>
+        <name>Pet Shop - Customer Welcome</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function () {
+  var P = 'x_2027317_pet_sh_0';
+  data.allowed = gs.hasRole(P + '.Pet Shop users');
+  if (!data.allowed) return;
+  var service = new PetShopOrderService();
+  data.isStaff = service.clerk();
+  data.isManager = service.manager();
+  data.firstName = String(gs.getUser().getDisplayName()).split(' ')[0];
+  data.catalogUrl = '?id=sc_cat_item&sys_id=a258d7e7c3641f10635f36ec05013139';
+  data.openCount = 0;
+  data.completedCount = 0;
+  data.recent = [];
+  var orders = new GlideRecordSecure(P + '_order');
+  orders.addQuery('order_for', gs.getUserID());
+  orders.addQuery('active', true);
+  orders.orderByDesc('sys_created_on');
+  orders.query();
+  while (orders.next()) {
+    data.openCount++;
+    if (data.recent.length < 3) data.recent.push({
+      number: orders.getValue('number'),
+      state: orders.getDisplayValue('state'),
+      tone: orders.getValue('state') === '6' ? 'ready' : orders.getValue('state') === '-5' ? 'pending' : 'processing',
+      total: orders.getDisplayValue('total_amount')
+    });
+  }
+  var completed = new GlideRecordSecure(P + '_order');
+  completed.addQuery('order_for', gs.getUserID());
+  completed.addQuery('state', '3');
+  completed.addQuery('active', false);
+  completed.query();
+  while (completed.next()) data.completedCount++;
+  var labels = {pedigree: 'Pedigree', purina: 'Purina', whiskas: 'Whiskas', royal_canin: 'Royal Canin', generic: 'Generic'};
+  var items = new GlideRecordSecure(P + '_pet_shop_items');
+  items.addQuery('stocks', '>', 0);
+  items.addQuery('price', '>', 0);
+  items.addQuery('expiry', '>=', new GlideDate().getValue());
+  items.addQuery('category', 'IN', 'food,toys');
+  items.orderBy('name');
+  items.orderBy('brand');
+  items.query();
+  var grouped = {}, names = [];
+  while (items.next()) {
+    var name = items.getValue('name'), price = Number(items.getValue('price'));
+    if (!grouped[name]) {
+      grouped[name] = {name: name, price: price, brands: [], image: '', category: items.getDisplayValue('category')};
+      names.push(name);
+    }
+    var product = grouped[name];
+    product.price = Math.min(product.price, price);
+    var brand = labels[items.getValue('brand')] || items.getDisplayValue('brand');
+    if (product.brands.indexOf(brand) < 0) product.brands.push(brand);
+    var image = items.getValue('image') || '';
+    if (!product.image && /^[a-f0-9]{32}$/.test(image)) product.image = '/' + image + '.iix';
+  }
+  data.products = [];
+  for (var i = 0; i < names.length && data.products.length < 3; i++) {
+    var p = grouped[names[i]];
+    p.brandText = p.brands.join(' · ');
+    data.products.push(p);
+  }
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:18:21</sys_created_on>
+        <sys_id>54d46319c3c91390635f36ec05013174</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Pet Shop - Customer Welcome</sys_name>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name>sp_widget_54d46319c3c91390635f36ec05013174</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:31:05</sys_updated_on>
+        <template><![CDATA[<main class="pet-welcome" ng-if="data.allowed">
+  <section class="pw-hero" aria-labelledby="pw-title">
+    <div class="pw-hero-copy">
+      <p class="pw-greeting">Hello, {{data.firstName}} <span aria-hidden="true">✦</span></p>
+      <p class="pw-eyebrow">A LITTLE CARE GOES A LONG WAY</p>
+      <h1 id="pw-title">Happy pets.<br><em>Happy homes.</em></h1>
+      <p class="pw-intro">Their favorite food, a new toy, and the everyday essentials. Find a brand they love and put it all in one order.</p>
+      <div class="pw-hero-actions"><a class="pw-button pw-primary" ng-href="{{data.catalogUrl}}">Shop pet supplies <span aria-hidden="true">↗</span></a><a class="pw-text-link" href="?id=pet_shop_home&view=open">View my orders <span aria-hidden="true">→</span></a></div>
+      <p class="pw-reassurance">Choose your brand <span aria-hidden="true">·</span> Order multiple items <span aria-hidden="true">·</span> Track every step</p>
+    </div>
+    <div class="pw-art" aria-hidden="true">
+      <div class="pw-orbit pw-orbit-one"></div><div class="pw-orbit pw-orbit-two"></div>
+      <svg class="pw-paw" viewBox="0 0 240 240" focusable="false"><ellipse cx="52" cy="85" rx="24" ry="32" transform="rotate(-27 52 85)"/><ellipse cx="96" cy="53" rx="24" ry="33" transform="rotate(-9 96 53)"/><ellipse cx="145" cy="56" rx="24" ry="33" transform="rotate(12 145 56)"/><ellipse cx="187" cy="92" rx="24" ry="32" transform="rotate(29 187 92)"/><path d="M65 155c18-19 25-47 53-47s36 28 55 47c27 29 17 62-10 62-18 0-29-12-44-12s-28 12-45 12c-29 0-38-34-9-62z"/></svg>
+      <span class="pw-art-star pw-star-one">✦</span><span class="pw-art-star pw-star-two">✧</span>
+      <div class="pw-art-note">Small essentials.<br><strong>Big tail wags.</strong></div>
+    </div>
+  </section>
+
+  <nav class="pw-shortcuts" aria-label="Your pet shop account">
+    <a class="pw-shortcut pw-shortcut-shop" ng-href="{{data.catalogUrl}}"><span class="pw-shortcut-icon" aria-hidden="true">＋</span><span><strong>Place an order</strong><small>Pick products, brands and quantities</small></span><span class="pw-arrow" aria-hidden="true">→</span></a>
+    <a class="pw-shortcut" href="?id=pet_shop_home&view=open"><span class="pw-shortcut-number">{{data.openCount}}</span><span><strong>My open orders</strong><small>See what is being prepared</small></span><span class="pw-arrow" aria-hidden="true">→</span></a>
+    <a class="pw-shortcut" href="?id=pet_shop_home&view=transactions"><span class="pw-shortcut-number">{{data.completedCount}}</span><span><strong>My transactions</strong><small>Look back at completed orders</small></span><span class="pw-arrow" aria-hidden="true">→</span></a>
+  </nav>
+
+  <section class="pw-section" aria-labelledby="pw-products-title">
+    <div class="pw-section-heading"><div><p class="pw-eyebrow">GOOD THINGS FOR GOOD COMPANIONS</p><h2 id="pw-products-title">A few everyday favorites</h2></div><a class="pw-text-link" href="?id=pet_shop_home&view=inventory">Browse all items <span aria-hidden="true">→</span></a></div>
+    <div class="pw-products">
+      <article class="pw-product" ng-repeat="p in data.products">
+        <div class="pw-product-image"><img ng-if="p.image" ng-src="{{p.image}}" alt="{{p.name}}"><span ng-if="!p.image" aria-hidden="true">]]>🐾<![CDATA[</span><span class="pw-category">{{p.category}}</span></div>
+        <div class="pw-product-copy"><h3>{{p.name}}</h3><p class="pw-brands">{{p.brandText}}</p><div class="pw-product-bottom"><p>From <strong>{{p.price | currency}}</strong></p><a ng-href="{{data.catalogUrl}}" aria-label="Choose a brand for {{p.name}}">Choose a brand <span aria-hidden="true">→</span></a></div></div>
+      </article>
+    </div>
+    <p ng-if="!data.products.length" class="pw-empty">New supplies are on their way. Check the inventory for available items.</p>
+  </section>
+
+  <section class="pw-section pw-orders" aria-labelledby="pw-orders-title">
+    <div class="pw-section-heading"><div><p class="pw-eyebrow">WE'RE ON IT</p><h2 id="pw-orders-title">Your open orders</h2></div><a class="pw-text-link" href="?id=pet_shop_home&view=open">View all open orders <span aria-hidden="true">→</span></a></div>
+    <div class="pw-order-row" ng-repeat="o in data.recent"><strong>{{o.number}}</strong><span class="pw-status pw-status-{{o.tone}}">{{o.state}}</span><strong class="pw-order-total">{{o.total}}</strong></div>
+    <div ng-if="!data.recent.length" class="pw-empty"><span aria-hidden="true">♡</span><p>Nothing waiting right now.</p><a ng-href="{{data.catalogUrl}}">Find something for your pet →</a></div>
+    <p ng-if="data.recent.length" class="pw-order-help">Open your orders to request a change or confirm receipt when your items are ready.</p>
+  </section>
+
+  <section class="pw-how" aria-label="How ordering works"><div><span>01</span><h3>Choose their essentials</h3><p>Select products, brands and quantities.</p></div><div><span>02</span><h3>We'll get them ready</h3><p>Your order is reviewed, then prepared for pickup.</p></div><div><span>03</span><h3>Bring the good stuff home</h3><p>Confirm receipt to complete your order.</p></div></section>
+  <nav class="pw-staff" ng-if="data.isStaff" aria-label="Team workspace"><strong>Team workspace</strong><a href="?id=pet_shop_home&view=all">All orders</a><a href="?id=pet_shop_home&view=open">My assigned orders</a><a ng-if="data.isManager" href="?id=pet_shop_home&view=approvals">My approvals</a><a ng-if="data.isManager" href="?id=pet_shop_home&view=reports">Reports and exports</a></nav>
+  <footer class="pw-footer"><span>Pet Shop Needs</span><span>A little care. A lot of love.</span></footer>
+</main>
+<div class="alert alert-info" ng-if="!data.allowed">Sign in with a Pet Shop user account to browse and order supplies.</div>
+]]></template>
+    </sp_widget>
+</record_update>

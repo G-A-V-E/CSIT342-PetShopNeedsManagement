@@ -11,7 +11,7 @@
         <enable_embeddables>false</enable_embeddables>
         <enable_favorites>false</enable_favorites>
         <hide_portal_name>false</hide_portal_name>
-        <homepage display_value="pet_shop_home">7d689be7c3641f10635f36ec05013170</homepage>
+        <homepage display_value="pet_shop_welcome">d4d42719c3c91390635f36ec050131ee</homepage>
         <icon/>
         <inactive>false</inactive>
         <kb_knowledge_base/>
@@ -33,14 +33,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-20 18:39:04</sys_created_on>
         <sys_id>ca689be7c3641f10635f36ec050131ba</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>Pet Shop Needs</sys_name>
         <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
         <sys_policy/>
         <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
         <sys_update_name>sp_portal_ca689be7c3641f10635f36ec050131ba</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-20 18:39:04</sys_updated_on>
+        <sys_updated_on>2026-12-08 16:32:21</sys_updated_on>
         <theme display_value="Coral">281507c44317d210ca4c1f425db8f2fd</theme>
         <title>Pet Shop Needs</title>
         <ts_index_group/>
