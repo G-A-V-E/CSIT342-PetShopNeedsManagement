@@ -2,29 +2,29 @@
     <sys_security_acl action="INSERT_OR_UPDATE">
         <active>true</active>
         <admin_overrides>true</admin_overrides>
-        <advanced>false</advanced>
+        <advanced>true</advanced>
         <applies_to/>
         <condition/>
         <controlled_by_refs/>
         <decision_type>allow</decision_type>
-        <description>Default access control on x_2027317_pet_sh_0_order_item</description>
+        <description>Allow delete for records in x_2027317_pet_sh_0_order_item, for users with role x_2027317_pet_sh_0.Pet Shop users, and if the ACL script returns true.</description>
         <local_or_existing>Existing</local_or_existing>
         <name>x_2027317_pet_sh_0_order_item</name>
         <operation display_value="delete">delete</operation>
-        <script/>
+        <script><![CDATA[answer=(gs.hasRole('admin')||gs.hasRole('x_2027317_pet_sh_0.Pet Shop managers'));]]></script>
         <security_attribute/>
         <sys_class_name>sys_security_acl</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-19 02:44:59</sys_created_on>
         <sys_id>987436cbc3681b10635f36ec0501311e</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name>x_2027317_pet_sh_0_order_item</sys_name>
         <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
         <sys_policy/>
         <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
         <sys_update_name>sys_security_acl_987436cbc3681b10635f36ec0501311e</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-19 02:44:59</sys_updated_on>
+        <sys_updated_on>2026-12-08 11:36:50</sys_updated_on>
         <type display_value="record">record</type>
     </sys_security_acl>
 </record_update>

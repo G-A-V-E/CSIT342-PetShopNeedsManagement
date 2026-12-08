@@ -49,8 +49,8 @@
         <exp_report_attrs>true</exp_report_attrs>
         <field>item</field>
         <field_list>brand,item,order,quantity,subtotal,unit_price</field_list>
-        <filter table="x_2027317_pet_sh_0_order_item">order.state=3^order.closed_atONLast month@javascript:gs.beginningOfLastMonth()@javascript:gs.endOfLastMonth()<item display_value="Completed" endquery="false" field="order.state" goto="false" newquery="false" operator="=" or="false" value="3"/>
-            <item endquery="false" field="order.closed_at" goto="false" newquery="false" operator="ON" or="false" value="Last month@javascript:gs.beginningOfLastMonth()@javascript:gs.endOfLastMonth()"/>
+        <filter table="x_2027317_pet_sh_0_order_item">order.state=3^order.closed_atONThis month@javascript:gs.beginningOfThisMonth()@javascript:gs.endOfThisMonth()<item display_value="Completed" endquery="false" field="order.state" goto="false" newquery="false" operator="=" or="false" value="3"/>
+            <item endquery="false" field="order.closed_at" goto="false" newquery="false" operator="ON" or="false" value="This month@javascript:gs.beginningOfThisMonth()@javascript:gs.endOfThisMonth()"/>
         </filter>
         <formatting_configuration>{"table":"incident","stringFormattingProperties":{},"durationFormattingProperties":{},"dateFormattingProperties":{},"numberFormattingProperties":{}}</formatting_configuration>
         <from/>
@@ -88,7 +88,7 @@
         <report_source/>
         <requested_by/>
         <required_translations/>
-        <roles/>
+        <roles>x_2027317_pet_sh_0.Pet Shop managers</roles>
         <row/>
         <sc_groupby_item_id/>
         <sc_groupby_variable_id/>
@@ -118,14 +118,14 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>global</sys_domain_path>
         <sys_id>58e5ed7fc3b45750635f36ec05013160</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>4</sys_mod_count>
         <sys_name>Pet Shop - Monthly Popularity</sys_name>
         <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
         <sys_policy/>
         <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
         <sys_update_name>sys_report_58e5ed7fc3b45750635f36ec05013160</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-03 15:17:26</sys_updated_on>
+        <sys_updated_on>2026-12-08 11:41:53</sys_updated_on>
         <table>x_2027317_pet_sh_0_order_item</table>
         <title>Pet Shop - Monthly Popularity</title>
         <title_horizontal_alignment>center</title_horizontal_alignment>

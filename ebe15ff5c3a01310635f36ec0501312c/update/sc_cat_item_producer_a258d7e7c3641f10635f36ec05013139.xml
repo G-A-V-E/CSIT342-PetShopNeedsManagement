@@ -50,7 +50,7 @@
         <ordered_item_link/>
         <owner display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</owner>
         <picture/>
-        <post_insert_script><![CDATA[(function(){var id=String(current.getUniqueValue()),session=gs.getSession(),key='petshop.m5.lines.'+id,raw=session.getClientData(key);session.clearClientData('petshop.m5.validated_order');if(!raw)return;var lines=JSON.parse(raw);session.putClientData('petshop.m5.insert_lines',id);try{for(var i=0;i<lines.length;i++){var l=new GlideRecord('x_2027317_pet_sh_0_order_item');l.initialize();l.setValue('order',id);l.setValue('item',lines[i].item);l.setValue('brand',lines[i].brand);l.setValue('quantity',lines[i].quantity);l.setValue('unit_price',lines[i].unit_price);l.setValue('subtotal',lines[i].subtotal);if(!l.insert())gs.error('Pet Shop M5: line insertion failed for '+id);}}finally{session.clearClientData(key);session.clearClientData('petshop.m5.insert_lines');}})();]]></post_insert_script>
+        <post_insert_script><![CDATA[(function(){var id=String(current.getUniqueValue()),session=gs.getSession(),key='petshop.m5.lines.'+id,raw=session.getClientData(key);session.putClientData('petshop.m5.validated_order', '');if(!raw)return;var lines=JSON.parse(raw);session.putClientData('petshop.m5.insert_lines',id);session.putClientData('petshop.demo.building_order',id);try{for(var i=0;i<lines.length;i++){var l=new GlideRecord('x_2027317_pet_sh_0_order_item');l.initialize();l.setValue('order',id);l.setValue('item',lines[i].item);l.setValue('brand',lines[i].brand);l.setValue('quantity',lines[i].quantity);l.setValue('unit_price',lines[i].unit_price);l.setValue('subtotal',lines[i].subtotal);if(!l.insert())gs.error('Pet Shop M5: line insertion failed for '+id);}}finally{session.putClientData(key, '');session.putClientData('petshop.m5.insert_lines', '');session.putClientData('petshop.demo.building_order','');}})();]]></post_insert_script>
         <preview>JavaScript: popupOpenStandard("com.glideapp.servicecatalog_cat_item_view.do?v=1&amp;sysparm_id=a258d7e7c3641f10635f36ec05013139&amp;sysparm_preview=true", "summary");</preview>
         <price>0</price>
         <published_ref/>
@@ -85,7 +85,7 @@ used[r.item]=(used[r.item]||0)+q;if(used[r.item]>Number(item.getValue('stocks'))
 if(!item.isValidField('price')){fail('Ordering is waiting for inventory pricing setup. Please contact the Pet Shop team.');return;}
 var price=Number(item.getValue('price'));if(!isFinite(price)||price<=0){fail('A valid price is needed for '+item.getValue('name')+'. Please contact the Pet Shop team.');return;}
 total+=price*q;checked.push({item:String(r.item),brand:String(r.brand),quantity:q,unit_price:price,subtotal:price*q,name:item.getValue('name')});}
-if(!current.getUniqueValue())current.setNewGuid();var id=String(current.getUniqueValue());
+if(!current.getUniqueValue()){fail('Please reload the order form and try again.');return;}var id=String(current.getUniqueValue());
 current.setValue('order_for',gs.getUserID());current.setValue('opened_by',gs.getUserID());current.setValue('short_description','Pet Shop order - '+checked.length+' item(s)');current.setValue('total_amount',total.toFixed(2));current.setValue('active',true);current.setValue('state','-5');
 var summary=[];for(var j=0;j<checked.length;j++)summary.push(checked[j].name+' | '+checked[j].brand+' | Qty '+checked[j].quantity+' | '+checked[j].subtotal.toFixed(2));
 current.setValue('description',summary.join('\n')+'\nNotes: '+(function(){var n=String(producer.order_notes);return (n=='undefined'||n=='null')?'':n;})());
@@ -101,14 +101,14 @@ producer.portal_redirect='?id=pet_shop_home&order_submitted=true';
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-20 18:38:50</sys_created_on>
         <sys_id>a258d7e7c3641f10635f36ec05013139</sys_id>
-        <sys_mod_count>12</sys_mod_count>
+        <sys_mod_count>14</sys_mod_count>
         <sys_name>Place a Pet Shop Order</sys_name>
         <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
         <sys_policy/>
         <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
         <sys_update_name>sc_cat_item_producer_a258d7e7c3641f10635f36ec05013139</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-07 11:36:55</sys_updated_on>
+        <sys_updated_on>2026-12-08 11:29:59</sys_updated_on>
         <table_name>x_2027317_pet_sh_0_order</table_name>
         <taxonomy_topic/>
         <template/>
@@ -116,7 +116,7 @@ producer.portal_redirect='?id=pet_shop_home&order_submitted=true';
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>12</version>
+        <version>14</version>
         <view/>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>
