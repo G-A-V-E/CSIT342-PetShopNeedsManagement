@@ -28,7 +28,7 @@
         <function_definition/>
         <function_field>false</function_field>
         <internal_type display_value="">glide_date</internal_type>
-        <mandatory>false</mandatory>
+        <mandatory>true</mandatory>
         <max_length>40</max_length>
         <name>x_2027317_pet_sh_0_pet_shop_items</name>
         <next_element/>
@@ -55,7 +55,7 @@
         <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
         <sys_update_name>sys_dictionary_x_2027317_pet_sh_0_pet_shop_items_expiry</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-15 10:27:28</sys_updated_on>
+        <sys_updated_on>2026-12-08 12:06:36</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

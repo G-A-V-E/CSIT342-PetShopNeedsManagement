@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
     <sys_app_module action="INSERT_OR_UPDATE">
-        <active>true</active>
+        <active>false</active>
         <application display_value="System Import Sets">import_sets</application>
         <assessment/>
         <device_type/>
@@ -19,7 +19,7 @@
         <query/>
         <report/>
         <require_confirmation>true</require_confirmation>
-        <roles/>
+        <roles>x_2027317_pet_sh_0.Pet Shop managers</roles>
         <route/>
         <screen/>
         <sys_class_name>sys_app_module</sys_class_name>
@@ -28,7 +28,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>136ae5b7c3f45750635f36ec05013196</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name>Pet Shop - Inventory Excel</sys_name>
         <sys_overrides/>
         <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
@@ -36,7 +36,7 @@
         <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
         <sys_update_name>sys_app_module_136ae5b7c3f45750635f36ec05013196</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-03 15:32:45</sys_updated_on>
+        <sys_updated_on>2026-12-08 12:16:18</sys_updated_on>
         <timeline_page/>
         <title>Pet Shop - Inventory Excel</title>
         <uncancelable>false</uncancelable>

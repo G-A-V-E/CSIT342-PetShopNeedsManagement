@@ -27,32 +27,14 @@
         <rest_service_text/>
         <rest_variables/>
         <role_conditions/>
-        <script><![CDATA[(function executeRule(current, previous) {
-    if (!current.stocks.changes()) {
-        return;
-    }
-
-    var before = previous.getValue('stocks');
-    var after = current.getValue('stocks');
-    if (gs.nil(before) || gs.nil(after)) {
-        return;
-    }
-
-    var configuredMinimum = gs.getProperty('x_2027317_pet_sh_0.inventory.minimum_stock', '2');
-    var minimum = /^[0-9]+$/.test(configuredMinimum) ? Number(configuredMinimum) : 2;
-
-    if (Number(before) > minimum && Number(after) <= minimum) {
-        gs.eventQueue('x_2027317_pet_sh_0.low_stock', current,
-            current.getValue('name'), current.getValue('category'));
-    }
-})(current, previous);]]></script>
+        <script><![CDATA[(function(current,previous){if(!current.stocks.changes()||Number(current.getValue('stocks'))>2||Number(previous.getValue('stocks'))<=2)return;var other=new GlideRecord('x_2027317_pet_sh_0_pet_shop_items');other.addQuery('category',current.getValue('category'));other.addQuery('sys_id','!=',current.getUniqueValue());other.addQuery('stocks','>',0);other.setLimit(1);other.query();if(!other.hasNext())gs.eventQueue('x_2027317_pet_sh_0.low_stock',current,current.getValue('name'),current.getValue('category'));})(current,previous);]]></script>
         <sys_class_name>sys_script</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-22 17:19:47</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>fd1951dcc3b81350635f36ec050131a3</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_name>Check Item Low Stock Threshold</sys_name>
         <sys_overrides/>
         <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
@@ -60,7 +42,7 @@
         <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
         <sys_update_name>sys_script_fd1951dcc3b81350635f36ec050131a3</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-03 15:21:08</sys_updated_on>
+        <sys_updated_on>2026-12-08 12:03:44</sys_updated_on>
         <template/>
         <when>after</when>
     </sys_script>

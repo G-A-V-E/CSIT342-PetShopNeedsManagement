@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_2027317_pet_sh_0_order</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Demo - Validate new order</name>
+        <order>30</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function(current,previous){if(gs.hasRole('admin'))return;var P='x_2027317_pet_sh_0',u=new GlideRecord('sys_user_has_role');if(!current.getValue('order_for'))current.setValue('order_for',gs.getUserID());u.addQuery('user',current.getValue('order_for'));u.addQuery('role.name',P+'.Pet Shop users');u.addQuery('user.active',true);u.setLimit(1);u.query();if(!u.hasNext()){gs.addErrorMessage('Order for must be an active Pet Shop user.');current.setAbortAction(true);return;}current.setValue('state','-5');current.setValue('approval','requested');current.setValue('active',true);current.setValue('stock_reserved',false);current.setValue('received_by_customer',false);if(gs.getSession().getClientData('petshop.m5.validated_order')!==String(current.getUniqueValue()))current.setValue('total_amount',0);if(!current.getValue('short_description'))current.setValue('short_description','Pet Shop Order');})(current,previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 12:07:01</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a64ba2d1c3451390635f36ec05013111</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Demo - Validate new order</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
+        <sys_update_name>sys_script_a64ba2d1c3451390635f36ec05013111</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 12:07:01</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=a64ba2d1c3451390635f36ec05013111"/>
+</record_update>
