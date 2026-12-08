@@ -32,7 +32,7 @@
   data.completedCount = 0;
   data.recent = [];
   var orders = new GlideRecordSecure(P + '_order');
-  orders.addQuery('order_for', gs.getUserID());
+  orders.addQuery(data.isStaff ? 'assigned_to' : 'order_for', gs.getUserID());
   orders.addQuery('active', true);
   orders.orderByDesc('sys_created_on');
   orders.query();
@@ -87,14 +87,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-08 16:18:21</sys_created_on>
         <sys_id>54d46319c3c91390635f36ec05013174</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name>Pet Shop - Customer Welcome</sys_name>
         <sys_package display_value="Pet Shop Needs Management" source="x_2027317_pet_sh_0">ebe15ff5c3a01310635f36ec0501312c</sys_package>
         <sys_policy/>
         <sys_scope display_value="Pet Shop Needs Management">ebe15ff5c3a01310635f36ec0501312c</sys_scope>
         <sys_update_name>sp_widget_54d46319c3c91390635f36ec05013174</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-08 16:31:05</sys_updated_on>
+        <sys_updated_on>2026-12-08 16:43:07</sys_updated_on>
         <template><![CDATA[<main class="pet-welcome" ng-if="data.allowed">
   <section class="pw-hero" aria-labelledby="pw-title">
     <div class="pw-hero-copy">
@@ -115,7 +115,7 @@
 
   <nav class="pw-shortcuts" aria-label="Your pet shop account">
     <a class="pw-shortcut pw-shortcut-shop" ng-href="{{data.catalogUrl}}"><span class="pw-shortcut-icon" aria-hidden="true">＋</span><span><strong>Place an order</strong><small>Pick products, brands and quantities</small></span><span class="pw-arrow" aria-hidden="true">→</span></a>
-    <a class="pw-shortcut" href="?id=pet_shop_home&view=open"><span class="pw-shortcut-number">{{data.openCount}}</span><span><strong>My open orders</strong><small>See what is being prepared</small></span><span class="pw-arrow" aria-hidden="true">→</span></a>
+    <a class="pw-shortcut" href="?id=pet_shop_home&view=open"><span class="pw-shortcut-number">{{data.openCount}}</span><span><strong>{{data.isStaff ? 'My assigned orders' : 'My open orders'}}</strong><small>See what is being prepared</small></span><span class="pw-arrow" aria-hidden="true">→</span></a>
     <a class="pw-shortcut" href="?id=pet_shop_home&view=transactions"><span class="pw-shortcut-number">{{data.completedCount}}</span><span><strong>My transactions</strong><small>Look back at completed orders</small></span><span class="pw-arrow" aria-hidden="true">→</span></a>
   </nav>
 
@@ -131,10 +131,10 @@
   </section>
 
   <section class="pw-section pw-orders" aria-labelledby="pw-orders-title">
-    <div class="pw-section-heading"><div><p class="pw-eyebrow">WE'RE ON IT</p><h2 id="pw-orders-title">Your open orders</h2></div><a class="pw-text-link" href="?id=pet_shop_home&view=open">View all open orders <span aria-hidden="true">→</span></a></div>
+    <div class="pw-section-heading"><div><p class="pw-eyebrow">WE'RE ON IT</p><h2 id="pw-orders-title">{{data.isStaff ? 'My assigned orders' : 'Your open orders'}}</h2></div><a class="pw-text-link" href="?id=pet_shop_home&view=open">View all open orders <span aria-hidden="true">→</span></a></div>
     <div class="pw-order-row" ng-repeat="o in data.recent"><strong>{{o.number}}</strong><span class="pw-status pw-status-{{o.tone}}">{{o.state}}</span><strong class="pw-order-total">{{o.total}}</strong></div>
     <div ng-if="!data.recent.length" class="pw-empty"><span aria-hidden="true">♡</span><p>Nothing waiting right now.</p><a ng-href="{{data.catalogUrl}}">Find something for your pet →</a></div>
-    <p ng-if="data.recent.length" class="pw-order-help">Open your orders to request a change or confirm receipt when your items are ready.</p>
+    <p ng-if="data.recent.length && !data.isStaff" class="pw-order-help">Open your orders to request a change or confirm receipt when your items are ready.</p><p ng-if="data.recent.length && data.isStaff" class="pw-order-help">Open your assigned orders to check totals and prepare them for pickup.</p>
   </section>
 
   <section class="pw-how" aria-label="How ordering works"><div><span>01</span><h3>Choose their essentials</h3><p>Select products, brands and quantities.</p></div><div><span>02</span><h3>We'll get them ready</h3><p>Your order is reviewed, then prepared for pickup.</p></div><div><span>03</span><h3>Bring the good stuff home</h3><p>Confirm receipt to complete your order.</p></div></section>
